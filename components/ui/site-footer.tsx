@@ -17,8 +17,8 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           <Logo locale={locale} invert />
           <p className="max-w-md text-sm leading-7 text-white/75">{t.brandTag}</p>
           <div className="text-sm text-white/70">
-            <p>{siteConfig.email}</p>
-            <p>{siteConfig.phone}</p>
+            <a className="block" href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>
+            <a className="mt-2 block" href={`tel:${siteConfig.phone}`}>{siteConfig.phone}</a>
           </div>
         </div>
 
@@ -36,15 +36,9 @@ export function SiteFooter({ locale }: { locale: Locale }) {
 
         <div className="space-y-4">
           <h3 className="font-semibold uppercase tracking-[0.24em] text-[#d7be8d]">
-            {t.footer.followUs}
+            {t.nav.contact}
           </h3>
           <div className="flex flex-col gap-3 text-sm text-white/75">
-            <a href={siteConfig.instagram} target="_blank" rel="noreferrer">
-              Instagram
-            </a>
-            <a href={siteConfig.facebook} target="_blank" rel="noreferrer">
-              Facebook
-            </a>
             <a href={siteConfig.whatsapp} target="_blank" rel="noreferrer">
               WhatsApp
             </a>

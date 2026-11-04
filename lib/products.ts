@@ -1,9 +1,11 @@
+import additionsJson from "./catalog-additions.json";
 import fs from "fs";
 import path from "path";
 
 import type { Locale } from "@/lib/types";
 import type { Product, SizePrice } from "@/lib/types";
 
+const additions = additionsJson as Record<string, { images: string[]; collection?: string; en?: {name:string;description:string}; fr?: {name:string;description:string}; ar?: {name:string;description:string} }>;
 const root = process.cwd();
 
 function findFirstExistingDirectory(candidates: string[]) {
@@ -140,7 +142,7 @@ const localizedText: Record<Locale, Record<string, { name: string; description: 
 };
 
 function getLocalizedDescription(id: string, locale: Locale) {
-  const localeText = localizedText[locale]?.[id];
+  const localeText = additions[id]?.[locale] || localizedText[locale]?.[id];
 
   if (localeText) {
     return localeText;
@@ -210,9 +212,10 @@ export function getProducts(locale: Locale = "en"): Product[] {
       description,
       excerpt,
       imageUrl: `/media/kaftans-pics/${image}`,
+      images: [`/media/kaftans-pics/${image}`, ...(additions[id]?.en ? additions[id].images.slice(1) : additions[id]?.images || [])],
       sizes,
       defaultPrice: sizes[0]?.price ?? 0,
-      collection: getCollection(Number(id))
+      collection: additions[id]?.collection || getCollection(Number(id))
     };
   });
 }

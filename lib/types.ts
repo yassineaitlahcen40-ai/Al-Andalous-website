@@ -11,6 +11,7 @@ export type Product = {
   description: string;
   excerpt: string;
   imageUrl: string;
+  images?: string[];
   sizes: SizePrice[];
   defaultPrice: number;
   collection: string;

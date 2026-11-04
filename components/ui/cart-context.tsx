@@ -2,7 +2,7 @@
 
 import { createContext, useContext, useEffect, useMemo, useState } from "react";
 
-import type { CartItem } from "@/lib/types";
+import type { CartItem, Product } from "@/lib/types";
 
 type CartContextValue = {
   items: CartItem[];
@@ -18,19 +18,32 @@ const CartContext = createContext<CartContextValue | null>(null);
 
 const STORAGE_KEY = "al-andalous-cart";
 
-export function CartProvider({ children }: { children: React.ReactNode }) {
+export function CartProvider({ children, catalog }: { children: React.ReactNode; catalog: Pick<Product, "id" | "name" | "imageUrl" | "sizes">[] }) {
   const [items, setItems] = useState<CartItem[]>([]);
 
+  const [loaded, setLoaded] = useState(false);
   useEffect(() => {
-    const stored = window.localStorage.getItem(STORAGE_KEY);
-    if (stored) {
-      setItems(JSON.parse(stored));
-    }
-  }, []);
-
+    try {
+      const stored = JSON.parse(window.localStorage.getItem(STORAGE_KEY) || "[]");
+      if (Array.isArray(stored)) {
+        setItems(stored.filter((item): item is CartItem => item &&
+          typeof item.id === "string" && typeof item.name === "string" &&
+          typeof item.imageUrl === "string" && typeof item.size === "string" &&
+          Number.isFinite(item.price) && item.price >= 0 &&
+          Number.isInteger(item.quantity) && item.quantity > 0).flatMap(item => {
+          const product = catalog.find(p => p.id === item.id);
+          const size = product?.sizes.find(s => s.size === item.size);
+          return product && size ? [{...item, name:product.name, imageUrl:product.imageUrl, price:size.price}] : [];
+        }));
+      }
+    } catch { /* A damaged or unavailable storage entry must not break the store. */ }
+    setLoaded(true);
+  }, [catalog]);
   useEffect(() => {
-    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
-  }, [items]);
+    if (!loaded) return;
+    try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(items)); }
+    catch { /* Shopping still works when browser storage is unavailable. */ }
+  }, [items, loaded]);
 
   const value = useMemo(() => {
     const count = items.reduce((total, item) => total + item.quantity, 0);
@@ -67,7 +80,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
         setItems((current) =>
           current.map((item) =>
             item.id === id && item.size === size
-              ? { ...item, quantity: Math.max(1, quantity) }
+              ? { ...item, quantity: Math.max(1, Math.floor(Number.isFinite(quantity) ? quantity : 1)) }
               : item
           )
         );

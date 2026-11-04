@@ -107,10 +107,8 @@ How it is used:
 Each size-price file should be plain text using one size per line:
 
 ```text
-S: 700
-M: 800
-L: 850
-XL: 950
+S: 1800
+L: 1800
 ```
 
 How it is used:
@@ -153,7 +151,7 @@ COD orders are stored in PostgreSQL and are managed from `/admin`. The customer 
 
 ### Required environment variables
 
-Copy `.env.example` to `.env.local` and configure:
+Copy `config/environment.example` to `.env.local` and configure:
 
 - `DATABASE_URL`: a PostgreSQL connection string. A hosted provider such as Neon, Supabase, or Railway is recommended for deployment.
 - `AUTH_SECRET`: a random secret with at least 32 characters.
@@ -195,3 +193,28 @@ The order is always written first, with prices recalculated on the server from t
 - Arabic layout uses RTL automatically.
 - Cart state is stored in browser local storage for now.
 - Contact details in `lib/site.ts` are placeholder values and should be updated for the real business.
+
+## Current storefront
+
+The catalogue contains 86 listings. Additional localized names, descriptions, collection assignments and gallery images are stored in `lib/catalog-additions.json`. Its localized entries take precedence over the numbered description files. Product IDs and image filenames remain internal; displayed product names do not include reference numbers.
+
+Catalogue prices are in MAD. The current range is 1,300–2,800 MAD, with equal S/L pricing. Saved carts refresh their prices from the server catalogue; checkout validates every price server-side. New photos are stored in `kaftans-pics/` and additional views in `kaftans-gallery/`.
+
+The contact form opens a draft in the visitor's email application. Collection advice is available through the contact page; no newsletter subscription service is connected.
+
+## Before public launch
+
+- Set the real HTTPS site URL and replace the `example.com` metadata base in `app/layout.tsx`.
+- Configure database, admin authentication and optional notifications through the hosting provider's secret settings. Never commit local environment files, passwords, hashes or API keys.
+- Apply `db/schema.sql` and verify a complete test order, admin access and notifications in a non-public environment.
+- Confirm production costs, final prices, available sizes, descriptions and delivery/return terms with the business.
+- Confirm business contact information and publish privacy, delivery and returns policies.
+- Review dependency security updates and validate the chosen hosting platform's image-file access.
+
+Generated build output, TypeScript caches, dependency directories, local databases, logs and `.env` files are ignored. The committed environment template contains variable names with empty values only.
+
+### Security follow-up before launch
+
+A database connection string was removed from the admin setup message. It existed in the original repository history: rotate that database user's credentials at the provider and update local/hosting secrets. This commit does not rewrite repository history. Coordinate any history cleanup separately.
+
+The production dependency audit reported six advisories (one critical, four high, one moderate), including a critical Next.js advisory. Its suggested framework fix requires a major-version upgrade; plan that migration and rerun the audit and application checks before public launch.

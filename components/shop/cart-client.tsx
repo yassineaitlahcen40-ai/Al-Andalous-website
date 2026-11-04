@@ -58,6 +58,7 @@ export function CartClient({ locale }: { locale: Locale }) {
                 <div className="flex flex-wrap items-center gap-3">
                   <input
                     type="number"
+                    aria-label={`${t.common.quantity}: ${item.name} (${item.size})`}
                     min={1}
                     value={item.quantity}
                     onChange={(event) =>
@@ -78,7 +79,7 @@ export function CartClient({ locale }: { locale: Locale }) {
           ))}
         </div>
 
-        <aside className="luxury-card h-fit p-6">
+        <aside className="luxury-card h-fit p-6 lg:sticky lg:top-28">
           <p className="text-sm font-semibold uppercase tracking-[0.24em] text-[#7b6654]">
             {t.common.orderSummary}
           </p>
@@ -96,6 +97,7 @@ export function CartClient({ locale }: { locale: Locale }) {
               <span>{formatCurrency(subtotal, locale)}</span>
             </div>
           </div>
+          <Link href={getLocalePath(locale, "/shop")} className="mt-6 block text-sm font-semibold text-emerald underline underline-offset-4">{t.common.continueShopping}</Link>
           <Link href={getLocalePath(locale, "/checkout")} className="btn-primary mt-6 w-full">
             {t.nav.checkout}
           </Link>

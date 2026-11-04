@@ -121,6 +121,8 @@ export function CheckoutClient({ locale }: { locale: Locale }) {
     );
   }
 
+  if (!items.length) return <div className="section-shell py-16"><div className="luxury-card p-12 text-center"><h1 className="font-[var(--font-display)] text-4xl">{t.common.emptyCart}</h1><Link href={getLocalePath(locale, "/shop")} className="btn-primary mt-6">{t.common.startShopping}</Link></div></div>;
+
   return (
     <div className="section-shell py-16">
       <div className="grid gap-8 lg:grid-cols-[1.15fr,0.85fr]">
@@ -128,22 +130,22 @@ export function CheckoutClient({ locale }: { locale: Locale }) {
           <section>
             <p className="text-sm font-semibold uppercase tracking-[0.24em] text-[#7b6654]">{t.common.customerInfo}</p>
             <div className="mt-5 grid gap-4 md:grid-cols-2">
-              <input required value={customer.name} onChange={(event) => updateCustomer("name", event.target.value)} className="input-base" placeholder={t.contact.form.name} />
-              <input type="email" value={customer.email} onChange={(event) => updateCustomer("email", event.target.value)} className="input-base" placeholder={t.contact.form.email} />
-              <input required type="tel" value={customer.phone} onChange={(event) => updateCustomer("phone", event.target.value)} className="input-base" placeholder={t.common.phone} />
-              <input required value={customer.country} onChange={(event) => updateCustomer("country", event.target.value)} className="input-base" placeholder={t.contact.form.country} />
+              <input required aria-label={t.contact.form.name} autoComplete="name" name="name" value={customer.name} onChange={(event) => updateCustomer("name", event.target.value)} className="input-base" placeholder={t.contact.form.name} />
+              <input type="email" aria-label={t.contact.form.email} autoComplete="email" name="email" value={customer.email} onChange={(event) => updateCustomer("email", event.target.value)} className="input-base" placeholder={t.contact.form.email} />
+              <input required type="tel" aria-label={t.common.phone} autoComplete="tel" name="phone" value={customer.phone} onChange={(event) => updateCustomer("phone", event.target.value)} className="input-base" placeholder={t.common.phone} />
+              <input required aria-label={t.contact.form.country} autoComplete="country-name" name="country" value={customer.country} onChange={(event) => updateCustomer("country", event.target.value)} className="input-base" placeholder={t.contact.form.country} />
             </div>
           </section>
 
           <section>
             <p className="text-sm font-semibold uppercase tracking-[0.24em] text-[#7b6654]">{t.common.shipping}</p>
             <div className="mt-5 grid gap-4">
-              <input required value={customer.address1} onChange={(event) => updateCustomer("address1", event.target.value)} className="input-base" placeholder={t.common.address1} />
-              <input value={customer.address2} onChange={(event) => updateCustomer("address2", event.target.value)} className="input-base" placeholder={t.common.address2} />
+              <input required aria-label={t.common.address1} autoComplete="address-line1" name="address1" value={customer.address1} onChange={(event) => updateCustomer("address1", event.target.value)} className="input-base" placeholder={t.common.address1} />
+              <input aria-label={t.common.address2} autoComplete="address-line2" name="address2" value={customer.address2} onChange={(event) => updateCustomer("address2", event.target.value)} className="input-base" placeholder={t.common.address2} />
               <div className="grid gap-4 md:grid-cols-3">
-                <input required value={customer.city} onChange={(event) => updateCustomer("city", event.target.value)} className="input-base" placeholder={t.common.city} />
-                <input required value={customer.region} onChange={(event) => updateCustomer("region", event.target.value)} className="input-base" placeholder={t.common.region} />
-                <input required value={customer.postalCode} onChange={(event) => updateCustomer("postalCode", event.target.value)} className="input-base" placeholder={t.common.postalCode} />
+                <input required aria-label={t.common.city} autoComplete="address-level2" name="city" value={customer.city} onChange={(event) => updateCustomer("city", event.target.value)} className="input-base" placeholder={t.common.city} />
+                <input required aria-label={t.common.region} autoComplete="address-level1" name="region" value={customer.region} onChange={(event) => updateCustomer("region", event.target.value)} className="input-base" placeholder={t.common.region} />
+                <input required aria-label={t.common.postalCode} autoComplete="postal-code" name="postalCode" value={customer.postalCode} onChange={(event) => updateCustomer("postalCode", event.target.value)} className="input-base" placeholder={t.common.postalCode} />
               </div>
             </div>
           </section>

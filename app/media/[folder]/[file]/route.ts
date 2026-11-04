@@ -2,7 +2,9 @@ import fs from "fs";
 import path from "path";
 
 const folderMap: Record<string, string[]> = {
+  design: ["design"],
   "kaftans-pics": ["kaftans-pics"],
+  "kaftans-gallery": ["kaftans-gallery"],
   descriptions: ["descriptions", "description"],
   description: ["description", "descriptions"],
   "sizes-prices": ["sizes-prices"]
@@ -12,7 +14,12 @@ export async function GET(
   _request: Request,
   { params }: { params: { folder: string; file: string } }
 ) {
-  const candidates = folderMap[params.folder] || [params.folder];
+  const candidates = Object.prototype.hasOwnProperty.call(folderMap, params.folder)
+    ? folderMap[params.folder]
+    : undefined;
+  if (!candidates || params.file === "." || params.file === ".." || /[\\/]/.test(params.file)) {
+    return new Response("Not found", { status: 404 });
+  }
   const resolvedFolder = candidates.find((candidate) =>
     fs.existsSync(path.join(process.cwd(), candidate, params.file))
   );

@@ -26,7 +26,8 @@ export default function CollectionsPage({ params }: { params: { locale: string }
         </h1>
       </div>
 
-      <section>
+      <nav aria-label={t.nav.collections} className="flex flex-wrap gap-3"><a href="#featured" className="btn-secondary">{t.sections.featured}</a><a href="#elegant" className="btn-secondary">{t.common.elegantStyles}</a><a href="#special" className="btn-secondary">{t.common.specialPieces}</a></nav>
+      <section id="featured">
         <SectionHeading
           eyebrow={t.common.featuredCollection}
           title={t.sections.featured}
@@ -35,7 +36,7 @@ export default function CollectionsPage({ params }: { params: { locale: string }
         <ProductGrid locale={locale} products={groups.featured} />
       </section>
 
-      <section>
+      <section id="elegant">
         <SectionHeading
           eyebrow={t.common.elegantStyles}
           title={t.common.elegantStyles}
@@ -44,7 +45,7 @@ export default function CollectionsPage({ params }: { params: { locale: string }
         <ProductGrid locale={locale} products={groups.elegant} />
       </section>
 
-      <section>
+      <section id="special">
         <SectionHeading
           eyebrow={t.common.specialPieces}
           title={t.common.specialPieces}

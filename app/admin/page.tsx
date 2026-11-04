@@ -46,7 +46,7 @@ function DatabaseSetupMessage() {
       <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[#a35642]">Admin setup</p>
       <h1 className="mt-3 font-[var(--font-display)] text-5xl">Connect your orders database</h1>
       <p className="mt-5 leading-7 text-[#806d60]">Login is working. Add DATABASE_URL to .env.local, then run db/schema.sql against that PostgreSQL database. After restarting the site, COD orders and the dashboard will be available.</p>
-      <pre className="mt-6 overflow-x-auto rounded-xl bg-[#2c2020] p-4 text-sm text-white">DATABASE_URL=postgres://user:password@host/database?sslmode=require</pre>
+      <p className="mt-6 text-sm text-[#806d60]">Use the DATABASE_URL value from your database provider. Keep it in local environment configuration or hosting secrets only.</p>
     </div>
   );
 }

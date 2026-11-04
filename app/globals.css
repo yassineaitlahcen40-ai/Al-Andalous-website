@@ -1,66 +1,59 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+:root { color-scheme: light; }
+html { scroll-behavior: smooth; scroll-padding-top: 110px; }
+body { @apply bg-parchment text-ink antialiased; }
+::selection { background: #dce8df; color: #173e34; }
+:focus-visible { outline: 2px solid #1b5b4b; outline-offset: 5px; }
+main:focus { outline: none; }
+a,button,input,select,textarea { -webkit-tap-highlight-color: transparent; }
+button,select { touch-action: manipulation; }
+.pattern-panel { background-color: #f1eee5; background-image: radial-gradient(circle at 1px 1px, #c2ae8126 1px, transparent 0); background-size: 22px 22px; }
+.arch-frame { border-radius: 180px 180px 12px 12px; }
+.section-shell { @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10; }
+.luxury-card { @apply rounded-2xl border border-[#e5e1d8] bg-white; box-shadow: 0 8px 32px #19392d05; }
+.input-base { @apply w-full rounded-lg border border-[#d4d6cc] bg-white px-4 py-3 text-base text-ink transition placeholder:text-[#74746a] focus:border-emerald focus:ring-2 focus:ring-emerald/10; min-height: 48px; }
+.btn-primary { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-emerald px-7 py-3 text-sm font-semibold text-white transition hover:bg-[#123f33]; }
+.btn-secondary { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-[#c6cdbf] bg-transparent px-7 py-3 text-sm font-semibold text-emerald transition hover:border-emerald hover:bg-emerald/5; }
+.site-header { background: #fcfaf6f5; backdrop-filter: blur(16px); border-bottom: 1px solid #e5e1d8; }
+.nav-link { @apply rounded-lg px-4 py-3 text-sm font-semibold text-[#5b6258] transition hover:bg-emerald/5 hover:text-emerald; }
+.nav-link.is-active { @apply bg-emerald/5 text-emerald; box-shadow: inset 0 -2px #1b5b4b; }
+.bag-button { @apply relative inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#d7dbd0] text-emerald transition hover:bg-emerald/5; }
+.bag-count { @apply absolute -end-1 -top-1 flex h-5 min-w-5 items-center justify-center rounded-full bg-emerald px-1 text-[10px] font-bold text-white; }
+.skip-link { position: fixed; top: -100px; inset-inline-start: 20px; z-index: 100; padding: 12px 20px; background: #1b5b4b; color: white; border-radius: 8px; }
+.skip-link:focus { top: 12px; }
+.product-card { transition: transform .25s, box-shadow .25s; }
+.product-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px #19392d0d; }
+footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+[dir="rtl"] .tracking-\[0\.35em\], [dir="rtl"] .tracking-\[0\.24em\] { letter-spacing: normal; }
+@media (max-width: 639px) { h1.text-6xl { font-size: 2.8rem; line-height: 1.06; } .py-20 { padding-top: 3.5rem; padding-bottom: 3.5rem; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *,*::before,*::after { animation: none !important; transition: none !important; } }
 
-:root {
-  color-scheme: light;
-}
+[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3 { font-family: var(--font-arabic), serif; line-height: 1.35; }
+[dir="rtl"] [class*="tracking-"] { letter-spacing: normal; }
 
-html {
-  scroll-behavior: smooth;
+/* Original business emblem, framed with its charcoal and antique-gold palette. */
+.brand-lockup { display: inline-flex; align-items: center; gap: 14px; flex-shrink: 0; text-decoration: none; }
+.brand-emblem { display: block; width: 68px; height: 68px; padding: 3px; border: 1px solid #bda06a; border-radius: 50%; background: #fcfaf6; box-shadow: 0 3px 12px #24242112; flex-shrink: 0; transition: box-shadow .2s, border-color .2s; }
+.brand-image { display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 50%; }
+.brand-wordmark { display: flex; flex-direction: column; gap: 7px; }
+.brand-name { font-family: var(--font-display), Georgia, serif; font-size: 28px; line-height: 1; font-weight: 600; letter-spacing: -.03em; color: #292b27; white-space: nowrap; }
+.brand-subtitle { display: flex; align-items: center; gap: 7px; font-size: 9px; line-height: 1.4; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #78623f; }
+.brand-subtitle::before { content: ""; width: 18px; height: 1px; background: #bda06a; }
+.brand-lockup:hover .brand-emblem { border-color: #93753c; box-shadow: 0 4px 16px #bda06a30; }
+.brand-lockup-inverse .brand-emblem { background: #292b27; border-color: #c6ab76; }
+.brand-lockup-inverse .brand-name { color: #faf5e9; }
+.brand-lockup-inverse .brand-subtitle { color: #d1b980; }
+.site-header { border-top: 2px solid #bda06a; }
+.site-header .nav-link.is-active { box-shadow: inset 0 -2px #bda06a; }
+footer.bg-ink { background: #242522; border-top: 3px solid #bda06a; }
+footer .brand-lockup:hover { text-decoration: none; }
+@media (max-width: 639px) {
+ .brand-lockup { gap: 10px; }
+ .brand-emblem { width: 56px; height: 56px; }
+ .brand-name { font-size: 23px; }
+ .brand-subtitle { font-size: 8px; letter-spacing: .12em; gap: 5px; }
+ .brand-subtitle::before { width: 12px; }
 }
-
-body {
-  @apply bg-parchment text-ink antialiased;
-  background-image:
-    radial-gradient(circle at top, rgba(210, 174, 109, 0.18), transparent 28%),
-    linear-gradient(180deg, #fffaf2 0%, #f8f0e3 100%);
-}
-
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  opacity: 0.4;
-  background-image:
-    linear-gradient(30deg, rgba(210, 174, 109, 0.07) 12%, transparent 12.5%, transparent 87%, rgba(210, 174, 109, 0.07) 87.5%, rgba(210, 174, 109, 0.07)),
-    linear-gradient(150deg, rgba(210, 174, 109, 0.07) 12%, transparent 12.5%, transparent 87%, rgba(210, 174, 109, 0.07) 87.5%, rgba(210, 174, 109, 0.07)),
-    linear-gradient(90deg, rgba(210, 174, 109, 0.05) 2%, transparent 2.5%, transparent 97%, rgba(210, 174, 109, 0.05) 97.5%, rgba(210, 174, 109, 0.05));
-  background-size: 88px 152px;
-  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.18), transparent 80%);
-}
-
-::selection {
-  background: rgba(106, 36, 53, 0.18);
-}
-
-.pattern-panel {
-  background-color: rgba(255, 251, 245, 0.72);
-  background-image: radial-gradient(circle at 1px 1px, rgba(210, 174, 109, 0.2) 1px, transparent 0);
-  background-size: 18px 18px;
-}
-
-.arch-frame {
-  border-radius: 999px 999px 28px 28px;
-}
-
-.section-shell {
-  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
-}
-
-.luxury-card {
-  @apply rounded-[28px] border border-white/70 bg-white/80 shadow-soft backdrop-blur;
-}
-
-.input-base {
-  @apply w-full rounded-2xl border border-[#dcc7a6] bg-white px-4 py-3 text-sm text-ink outline-none transition placeholder:text-[#8f7a63] focus:border-merlot focus:ring-2 focus:ring-merlot/10;
-}
-
-.btn-primary {
-  @apply inline-flex items-center justify-center rounded-full bg-emerald px-6 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-[#144739];
-}
-
-.btn-secondary {
-  @apply inline-flex items-center justify-center rounded-full border border-[#c7ab7a] bg-white/70 px-6 py-3 text-sm font-semibold text-ink transition hover:-translate-y-0.5 hover:border-merlot hover:text-merlot;
-}
+@media (max-width: 359px) { .brand-name { font-size: 20px; } .brand-subtitle { font-size: 7px; } .brand-lockup { gap: 7px; } }

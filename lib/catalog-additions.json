@@ -1,0 +1,1436 @@
+{
+  "9": {
+    "images": [
+      "/media/kaftans-gallery/9-1.jpeg"
+    ],
+    "en": {
+      "name": "Olive and gold kaftan",
+      "description": "A Moroccan kaftan in olive and gold. Decorative trim frames the front and sleeves, complemented by a coordinating waist belt."
+    },
+    "fr": {
+      "name": "Caftan olive et doré",
+      "description": "Un caftan marocain olive et doré. Des bordures décoratives soulignent le devant et les manches, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان زيتوني وذهبي",
+      "description": "قفطان مغربي بلون زيتوني وذهبي. زخارف على الحواف والأكمام مع حزام متناسق عند الخصر."
+    },
+    "collection": "elegant"
+  },
+  "10": {
+    "images": [
+      "/media/kaftans-gallery/10-2.jpeg"
+    ],
+    "en": {
+      "name": "Black and red kaftan",
+      "description": "A Moroccan kaftan in black and red. Clean lines and a contrasting waist belt create a simple, balanced silhouette."
+    },
+    "fr": {
+      "name": "Caftan noir et rouge",
+      "description": "Un caftan marocain noir et rouge. Des lignes épurées et une ceinture contrastante dessinent une silhouette sobre et équilibrée."
+    },
+    "ar": {
+      "name": "قفطان أسود وأحمر",
+      "description": "قفطان مغربي بلون أسود وأحمر. خطوط بسيطة وحزام بلون متباين يمنحان القطعة إطلالة متوازنة."
+    },
+    "collection": "elegant"
+  },
+  "11": {
+    "images": [
+      "/media/kaftans-gallery/11-3.jpeg"
+    ],
+    "en": {
+      "name": "Champagne kaftan",
+      "description": "A Moroccan kaftan in champagne. Clean lines and a contrasting waist belt create a simple, balanced silhouette."
+    },
+    "fr": {
+      "name": "Caftan champagne",
+      "description": "Un caftan marocain champagne. Des lignes épurées et une ceinture contrastante dessinent une silhouette sobre et équilibrée."
+    },
+    "ar": {
+      "name": "قفطان شامبانيا",
+      "description": "قفطان مغربي بلون شامبانيا. خطوط بسيطة وحزام بلون متباين يمنحان القطعة إطلالة متوازنة."
+    },
+    "collection": "elegant"
+  },
+  "12": {
+    "images": [
+      "/media/kaftans-gallery/12-4.jpeg"
+    ],
+    "en": {
+      "name": "Burgundy and gold kaftan",
+      "description": "A Moroccan kaftan in burgundy and gold. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan bordeaux et doré",
+      "description": "Un caftan marocain bordeaux et doré. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان عنابي وذهبي",
+      "description": "قفطان مغربي بلون عنابي وذهبي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "13": {
+    "images": [
+      "/media/kaftans-gallery/13-5.jpeg"
+    ],
+    "en": {
+      "name": "Lilac kaftan",
+      "description": "A Moroccan kaftan in lilac. An all-over patterned finish brings depth to this long silhouette, with contrasting borders and a waist belt."
+    },
+    "fr": {
+      "name": "Caftan lilas",
+      "description": "Un caftan marocain lilas. Un motif sur l’ensemble du vêtement enrichit cette silhouette longue, avec des bordures contrastantes et une ceinture."
+    },
+    "ar": {
+      "name": "قفطان ليلكي",
+      "description": "قفطان مغربي بلون ليلكي. نقوش تغطي التصميم وتضيف عمقاً للإطلالة الطويلة مع حواف متباينة وحزام عند الخصر."
+    },
+    "collection": "special"
+  },
+  "14": {
+    "images": [
+      "/media/kaftans-gallery/14-6.jpeg"
+    ],
+    "en": {
+      "name": "Ivory and gold kaftan",
+      "description": "A Moroccan kaftan in ivory and gold. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan ivoire et doré",
+      "description": "Un caftan marocain ivoire et doré. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان عاجي وذهبي",
+      "description": "قفطان مغربي بلون عاجي وذهبي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "15": {
+    "images": [
+      "/media/kaftans-gallery/15-7.jpeg"
+    ],
+    "en": {
+      "name": "Royal blue kaftan",
+      "description": "A Moroccan kaftan in royal blue. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan bleu royal",
+      "description": "Un caftan marocain bleu royal. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أزرق ملكي",
+      "description": "قفطان مغربي بلون أزرق ملكي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "16": {
+    "images": [
+      "/media/kaftans-gallery/16-8.jpeg",
+      "/media/kaftans-gallery/16-72.jpeg"
+    ],
+    "en": {
+      "name": "Navy blue kaftan",
+      "description": "A Moroccan kaftan in navy blue. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan bleu marine",
+      "description": "Un caftan marocain bleu marine. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أزرق داكن",
+      "description": "قفطان مغربي بلون أزرق داكن. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "17": {
+    "images": [
+      "/media/kaftans-gallery/17-9.jpeg",
+      "/media/kaftans-gallery/17-82.jpeg"
+    ],
+    "en": {
+      "name": "Slate blue and gold kaftan",
+      "description": "A Moroccan kaftan in slate blue and gold. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan bleu ardoise et doré",
+      "description": "Un caftan marocain bleu ardoise et doré. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أزرق رمادي وذهبي",
+      "description": "قفطان مغربي بلون أزرق رمادي وذهبي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "18": {
+    "images": [
+      "/media/kaftans-gallery/18-10.jpeg"
+    ],
+    "en": {
+      "name": "Grey and yellow kaftan",
+      "description": "A Moroccan kaftan in grey and yellow. Clean lines and a contrasting waist belt create a simple, balanced silhouette."
+    },
+    "fr": {
+      "name": "Caftan gris et jaune",
+      "description": "Un caftan marocain gris et jaune. Des lignes épurées et une ceinture contrastante dessinent une silhouette sobre et équilibrée."
+    },
+    "ar": {
+      "name": "قفطان رمادي وأصفر",
+      "description": "قفطان مغربي بلون رمادي وأصفر. خطوط بسيطة وحزام بلون متباين يمنحان القطعة إطلالة متوازنة."
+    },
+    "collection": "elegant"
+  },
+  "19": {
+    "images": [
+      "/media/kaftans-gallery/19-11.jpeg",
+      "/media/kaftans-gallery/19-89.jpeg"
+    ],
+    "en": {
+      "name": "Purple and gold kaftan",
+      "description": "A Moroccan kaftan in purple and gold. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan violet et doré",
+      "description": "Un caftan marocain violet et doré. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان بنفسجي وذهبي",
+      "description": "قفطان مغربي بلون بنفسجي وذهبي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "5": {
+    "images": [
+      "/media/kaftans-gallery/5-12.jpeg",
+      "/media/kaftans-gallery/5-25.jpeg",
+      "/media/kaftans-gallery/5-60.jpeg"
+    ]
+  },
+  "20": {
+    "images": [
+      "/media/kaftans-gallery/20-13.jpeg"
+    ],
+    "en": {
+      "name": "Ivory and gold kaftan",
+      "description": "A Moroccan kaftan in ivory and gold. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan ivoire et doré",
+      "description": "Un caftan marocain ivoire et doré. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان عاجي وذهبي",
+      "description": "قفطان مغربي بلون عاجي وذهبي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "21": {
+    "images": [
+      "/media/kaftans-gallery/21-14.jpeg"
+    ],
+    "en": {
+      "name": "Forest green kaftan",
+      "description": "A Moroccan kaftan in forest green. An all-over patterned finish brings depth to this long silhouette, with contrasting borders and a waist belt."
+    },
+    "fr": {
+      "name": "Caftan vert forêt",
+      "description": "Un caftan marocain vert forêt. Un motif sur l’ensemble du vêtement enrichit cette silhouette longue, avec des bordures contrastantes et une ceinture."
+    },
+    "ar": {
+      "name": "قفطان أخضر داكن",
+      "description": "قفطان مغربي بلون أخضر داكن. نقوش تغطي التصميم وتضيف عمقاً للإطلالة الطويلة مع حواف متباينة وحزام عند الخصر."
+    },
+    "collection": "special"
+  },
+  "22": {
+    "images": [
+      "/media/kaftans-gallery/22-15.jpeg"
+    ],
+    "en": {
+      "name": "Ivory and gold kaftan",
+      "description": "A Moroccan kaftan in ivory and gold. Decorative trim frames the front and sleeves, complemented by a coordinating waist belt."
+    },
+    "fr": {
+      "name": "Caftan ivoire et doré",
+      "description": "Un caftan marocain ivoire et doré. Des bordures décoratives soulignent le devant et les manches, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان عاجي وذهبي",
+      "description": "قفطان مغربي بلون عاجي وذهبي. زخارف على الحواف والأكمام مع حزام متناسق عند الخصر."
+    },
+    "collection": "elegant"
+  },
+  "23": {
+    "images": [
+      "/media/kaftans-gallery/23-16.jpeg",
+      "/media/kaftans-gallery/23-50.jpeg"
+    ],
+    "en": {
+      "name": "Royal blue kaftan",
+      "description": "A Moroccan kaftan in royal blue. An all-over patterned finish brings depth to this long silhouette, with contrasting borders and a waist belt."
+    },
+    "fr": {
+      "name": "Caftan bleu royal",
+      "description": "Un caftan marocain bleu royal. Un motif sur l’ensemble du vêtement enrichit cette silhouette longue, avec des bordures contrastantes et une ceinture."
+    },
+    "ar": {
+      "name": "قفطان أزرق ملكي",
+      "description": "قفطان مغربي بلون أزرق ملكي. نقوش تغطي التصميم وتضيف عمقاً للإطلالة الطويلة مع حواف متباينة وحزام عند الخصر."
+    },
+    "collection": "special"
+  },
+  "24": {
+    "images": [
+      "/media/kaftans-gallery/24-17.jpeg",
+      "/media/kaftans-gallery/24-35.jpeg"
+    ],
+    "en": {
+      "name": "Red and gold kaftan",
+      "description": "A Moroccan kaftan in red and gold. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan rouge et doré",
+      "description": "Un caftan marocain rouge et doré. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أحمر وذهبي",
+      "description": "قفطان مغربي بلون أحمر وذهبي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "25": {
+    "images": [
+      "/media/kaftans-gallery/25-18.jpeg"
+    ],
+    "en": {
+      "name": "Sky blue and gold kaftan",
+      "description": "A Moroccan kaftan in sky blue and gold. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan bleu ciel et doré",
+      "description": "Un caftan marocain bleu ciel et doré. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أزرق سماوي وذهبي",
+      "description": "قفطان مغربي بلون أزرق سماوي وذهبي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "26": {
+    "images": [
+      "/media/kaftans-gallery/26-19.jpeg"
+    ],
+    "en": {
+      "name": "Burgundy and gold kaftan",
+      "description": "A Moroccan kaftan in burgundy and gold. Clean lines and a contrasting waist belt create a simple, balanced silhouette."
+    },
+    "fr": {
+      "name": "Caftan bordeaux et doré",
+      "description": "Un caftan marocain bordeaux et doré. Des lignes épurées et une ceinture contrastante dessinent une silhouette sobre et équilibrée."
+    },
+    "ar": {
+      "name": "قفطان عنابي وذهبي",
+      "description": "قفطان مغربي بلون عنابي وذهبي. خطوط بسيطة وحزام بلون متباين يمنحان القطعة إطلالة متوازنة."
+    },
+    "collection": "elegant"
+  },
+  "27": {
+    "images": [
+      "/media/kaftans-gallery/27-20.jpeg"
+    ],
+    "en": {
+      "name": "Ivory and gold kaftan",
+      "description": "A Moroccan kaftan in ivory and gold. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan ivoire et doré",
+      "description": "Un caftan marocain ivoire et doré. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان عاجي وذهبي",
+      "description": "قفطان مغربي بلون عاجي وذهبي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "28": {
+    "images": [
+      "/media/kaftans-gallery/28-21.jpeg"
+    ],
+    "en": {
+      "name": "Ivory and pink kaftan",
+      "description": "A Moroccan kaftan in ivory and pink. Decorative trim frames the front and sleeves, complemented by a coordinating waist belt."
+    },
+    "fr": {
+      "name": "Caftan ivoire et rose",
+      "description": "Un caftan marocain ivoire et rose. Des bordures décoratives soulignent le devant et les manches, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان عاجي ووردي",
+      "description": "قفطان مغربي بلون عاجي ووردي. زخارف على الحواف والأكمام مع حزام متناسق عند الخصر."
+    },
+    "collection": "elegant"
+  },
+  "29": {
+    "images": [
+      "/media/kaftans-gallery/29-22.jpeg"
+    ],
+    "en": {
+      "name": "Lilac kaftan",
+      "description": "A Moroccan kaftan in lilac. Decorative trim frames the front and sleeves, complemented by a coordinating waist belt."
+    },
+    "fr": {
+      "name": "Caftan lilas",
+      "description": "Un caftan marocain lilas. Des bordures décoratives soulignent le devant et les manches, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان ليلكي",
+      "description": "قفطان مغربي بلون ليلكي. زخارف على الحواف والأكمام مع حزام متناسق عند الخصر."
+    },
+    "collection": "elegant"
+  },
+  "30": {
+    "images": [
+      "/media/kaftans-gallery/30-23.jpeg"
+    ],
+    "en": {
+      "name": "Orange kaftan",
+      "description": "A Moroccan kaftan in orange. Clean lines and a contrasting waist belt create a simple, balanced silhouette."
+    },
+    "fr": {
+      "name": "Caftan orange",
+      "description": "Un caftan marocain orange. Des lignes épurées et une ceinture contrastante dessinent une silhouette sobre et équilibrée."
+    },
+    "ar": {
+      "name": "قفطان برتقالي",
+      "description": "قفطان مغربي بلون برتقالي. خطوط بسيطة وحزام بلون متباين يمنحان القطعة إطلالة متوازنة."
+    },
+    "collection": "elegant"
+  },
+  "31": {
+    "images": [
+      "/media/kaftans-gallery/31-24.jpeg",
+      "/media/kaftans-gallery/31-37.jpeg",
+      "/media/kaftans-gallery/31-81.jpeg"
+    ],
+    "en": {
+      "name": "Forest green kaftan",
+      "description": "A Moroccan kaftan in forest green. An all-over patterned finish brings depth to this long silhouette, with contrasting borders and a waist belt."
+    },
+    "fr": {
+      "name": "Caftan vert forêt",
+      "description": "Un caftan marocain vert forêt. Un motif sur l’ensemble du vêtement enrichit cette silhouette longue, avec des bordures contrastantes et une ceinture."
+    },
+    "ar": {
+      "name": "قفطان أخضر داكن",
+      "description": "قفطان مغربي بلون أخضر داكن. نقوش تغطي التصميم وتضيف عمقاً للإطلالة الطويلة مع حواف متباينة وحزام عند الخصر."
+    },
+    "collection": "special"
+  },
+  "3": {
+    "images": [
+      "/media/kaftans-gallery/3-26.jpeg"
+    ]
+  },
+  "32": {
+    "images": [
+      "/media/kaftans-gallery/32-27.jpeg"
+    ],
+    "en": {
+      "name": "Forest green kaftan",
+      "description": "A Moroccan kaftan in forest green. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan vert forêt",
+      "description": "Un caftan marocain vert forêt. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أخضر داكن",
+      "description": "قفطان مغربي بلون أخضر داكن. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "33": {
+    "images": [
+      "/media/kaftans-gallery/33-28.jpeg"
+    ],
+    "en": {
+      "name": "Blue and ivory kaftan",
+      "description": "A Moroccan kaftan in blue and ivory. Clean lines and a contrasting waist belt create a simple, balanced silhouette."
+    },
+    "fr": {
+      "name": "Caftan bleu et ivoire",
+      "description": "Un caftan marocain bleu et ivoire. Des lignes épurées et une ceinture contrastante dessinent une silhouette sobre et équilibrée."
+    },
+    "ar": {
+      "name": "قفطان أزرق وعاجي",
+      "description": "قفطان مغربي بلون أزرق وعاجي. خطوط بسيطة وحزام بلون متباين يمنحان القطعة إطلالة متوازنة."
+    },
+    "collection": "elegant"
+  },
+  "34": {
+    "images": [
+      "/media/kaftans-gallery/34-29.jpeg"
+    ],
+    "en": {
+      "name": "Purple and gold kaftan",
+      "description": "A Moroccan kaftan in purple and gold. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan violet et doré",
+      "description": "Un caftan marocain violet et doré. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان بنفسجي وذهبي",
+      "description": "قفطان مغربي بلون بنفسجي وذهبي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "35": {
+    "images": [
+      "/media/kaftans-gallery/35-30.jpeg"
+    ],
+    "en": {
+      "name": "Orange kaftan",
+      "description": "A Moroccan kaftan in orange. An all-over patterned finish brings depth to this long silhouette, with contrasting borders and a waist belt."
+    },
+    "fr": {
+      "name": "Caftan orange",
+      "description": "Un caftan marocain orange. Un motif sur l’ensemble du vêtement enrichit cette silhouette longue, avec des bordures contrastantes et une ceinture."
+    },
+    "ar": {
+      "name": "قفطان برتقالي",
+      "description": "قفطان مغربي بلون برتقالي. نقوش تغطي التصميم وتضيف عمقاً للإطلالة الطويلة مع حواف متباينة وحزام عند الخصر."
+    },
+    "collection": "special"
+  },
+  "36": {
+    "images": [
+      "/media/kaftans-gallery/36-31.jpeg"
+    ],
+    "en": {
+      "name": "Ivory and green kaftan",
+      "description": "A Moroccan kaftan in ivory and green. Decorative trim frames the front and sleeves, complemented by a coordinating waist belt."
+    },
+    "fr": {
+      "name": "Caftan ivoire et vert",
+      "description": "Un caftan marocain ivoire et vert. Des bordures décoratives soulignent le devant et les manches, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان عاجي وأخضر",
+      "description": "قفطان مغربي بلون عاجي وأخضر. زخارف على الحواف والأكمام مع حزام متناسق عند الخصر."
+    },
+    "collection": "elegant"
+  },
+  "37": {
+    "images": [
+      "/media/kaftans-gallery/37-32.jpeg"
+    ],
+    "en": {
+      "name": "Terracotta and gold kaftan",
+      "description": "A Moroccan kaftan in terracotta and gold. Decorative trim frames the front and sleeves, complemented by a coordinating waist belt."
+    },
+    "fr": {
+      "name": "Caftan terracotta et doré",
+      "description": "Un caftan marocain terracotta et doré. Des bordures décoratives soulignent le devant et les manches, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان طوبي وذهبي",
+      "description": "قفطان مغربي بلون طوبي وذهبي. زخارف على الحواف والأكمام مع حزام متناسق عند الخصر."
+    },
+    "collection": "elegant"
+  },
+  "38": {
+    "images": [
+      "/media/kaftans-gallery/38-33.jpeg"
+    ],
+    "en": {
+      "name": "Forest green kaftan",
+      "description": "A Moroccan kaftan in forest green. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan vert forêt",
+      "description": "Un caftan marocain vert forêt. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أخضر داكن",
+      "description": "قفطان مغربي بلون أخضر داكن. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "39": {
+    "images": [
+      "/media/kaftans-gallery/39-34.jpeg"
+    ],
+    "en": {
+      "name": "Black and gold kaftan",
+      "description": "A Moroccan kaftan in black and gold. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan noir et doré",
+      "description": "Un caftan marocain noir et doré. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أسود وذهبي",
+      "description": "قفطان مغربي بلون أسود وذهبي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "40": {
+    "images": [
+      "/media/kaftans-gallery/40-36.jpeg"
+    ],
+    "en": {
+      "name": "Emerald green and gold kaftan",
+      "description": "A Moroccan kaftan in emerald green and gold. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan vert émeraude et doré",
+      "description": "Un caftan marocain vert émeraude et doré. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أخضر زمردي وذهبي",
+      "description": "قفطان مغربي بلون أخضر زمردي وذهبي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "41": {
+    "images": [
+      "/media/kaftans-gallery/41-38.jpeg"
+    ],
+    "en": {
+      "name": "Black and red kaftan",
+      "description": "A Moroccan kaftan in black and red. An all-over patterned finish brings depth to this long silhouette, with contrasting borders and a waist belt."
+    },
+    "fr": {
+      "name": "Caftan noir et rouge",
+      "description": "Un caftan marocain noir et rouge. Un motif sur l’ensemble du vêtement enrichit cette silhouette longue, avec des bordures contrastantes et une ceinture."
+    },
+    "ar": {
+      "name": "قفطان أسود وأحمر",
+      "description": "قفطان مغربي بلون أسود وأحمر. نقوش تغطي التصميم وتضيف عمقاً للإطلالة الطويلة مع حواف متباينة وحزام عند الخصر."
+    },
+    "collection": "special"
+  },
+  "7": {
+    "images": [
+      "/media/kaftans-gallery/7-39.jpeg"
+    ]
+  },
+  "42": {
+    "images": [
+      "/media/kaftans-gallery/42-40.jpeg"
+    ],
+    "en": {
+      "name": "Royal blue kaftan",
+      "description": "A Moroccan kaftan in royal blue. Decorative trim frames the front and sleeves, complemented by a coordinating waist belt."
+    },
+    "fr": {
+      "name": "Caftan bleu royal",
+      "description": "Un caftan marocain bleu royal. Des bordures décoratives soulignent le devant et les manches, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أزرق ملكي",
+      "description": "قفطان مغربي بلون أزرق ملكي. زخارف على الحواف والأكمام مع حزام متناسق عند الخصر."
+    },
+    "collection": "elegant"
+  },
+  "43": {
+    "images": [
+      "/media/kaftans-gallery/43-41.jpeg"
+    ],
+    "en": {
+      "name": "Black and gold kaftan",
+      "description": "A Moroccan kaftan in black and gold. Decorative trim frames the front and sleeves, complemented by a coordinating waist belt."
+    },
+    "fr": {
+      "name": "Caftan noir et doré",
+      "description": "Un caftan marocain noir et doré. Des bordures décoratives soulignent le devant et les manches, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أسود وذهبي",
+      "description": "قفطان مغربي بلون أسود وذهبي. زخارف على الحواف والأكمام مع حزام متناسق عند الخصر."
+    },
+    "collection": "elegant"
+  },
+  "44": {
+    "images": [
+      "/media/kaftans-gallery/44-42.jpeg"
+    ],
+    "en": {
+      "name": "Black and silver kaftan",
+      "description": "A Moroccan kaftan in black and silver. An all-over patterned finish brings depth to this long silhouette, with contrasting borders and a waist belt."
+    },
+    "fr": {
+      "name": "Caftan noir et argenté",
+      "description": "Un caftan marocain noir et argenté. Un motif sur l’ensemble du vêtement enrichit cette silhouette longue, avec des bordures contrastantes et une ceinture."
+    },
+    "ar": {
+      "name": "قفطان أسود وفضي",
+      "description": "قفطان مغربي بلون أسود وفضي. نقوش تغطي التصميم وتضيف عمقاً للإطلالة الطويلة مع حواف متباينة وحزام عند الخصر."
+    },
+    "collection": "special"
+  },
+  "45": {
+    "images": [
+      "/media/kaftans-gallery/45-43.jpeg"
+    ],
+    "en": {
+      "name": "Taupe kaftan",
+      "description": "A Moroccan kaftan in taupe. Clean lines and a contrasting waist belt create a simple, balanced silhouette."
+    },
+    "fr": {
+      "name": "Caftan taupe",
+      "description": "Un caftan marocain taupe. Des lignes épurées et une ceinture contrastante dessinent une silhouette sobre et équilibrée."
+    },
+    "ar": {
+      "name": "قفطان رمادي بني",
+      "description": "قفطان مغربي بلون رمادي بني. خطوط بسيطة وحزام بلون متباين يمنحان القطعة إطلالة متوازنة."
+    },
+    "collection": "elegant"
+  },
+  "46": {
+    "images": [
+      "/media/kaftans-gallery/46-44.jpeg"
+    ],
+    "en": {
+      "name": "Yellow kaftan",
+      "description": "A Moroccan kaftan in yellow. An all-over patterned finish brings depth to this long silhouette, with contrasting borders and a waist belt."
+    },
+    "fr": {
+      "name": "Caftan jaune",
+      "description": "Un caftan marocain jaune. Un motif sur l’ensemble du vêtement enrichit cette silhouette longue, avec des bordures contrastantes et une ceinture."
+    },
+    "ar": {
+      "name": "قفطان أصفر",
+      "description": "قفطان مغربي بلون أصفر. نقوش تغطي التصميم وتضيف عمقاً للإطلالة الطويلة مع حواف متباينة وحزام عند الخصر."
+    },
+    "collection": "special"
+  },
+  "47": {
+    "images": [
+      "/media/kaftans-gallery/47-45.jpeg"
+    ],
+    "en": {
+      "name": "Royal blue kaftan",
+      "description": "A Moroccan kaftan in royal blue. A light-catching patterned finish and a defined waist create a refined evening silhouette."
+    },
+    "fr": {
+      "name": "Caftan bleu royal",
+      "description": "Un caftan marocain bleu royal. Un motif aux reflets lumineux et une taille soulignée composent une silhouette de soirée raffinée."
+    },
+    "ar": {
+      "name": "قفطان أزرق ملكي",
+      "description": "قفطان مغربي بلون أزرق ملكي. نقوش تعكس الضوء مع خصر محدد تمنح القطعة إطلالة مسائية أنيقة."
+    },
+    "collection": "special"
+  },
+  "48": {
+    "images": [
+      "/media/kaftans-gallery/48-46.jpeg"
+    ],
+    "en": {
+      "name": "Burgundy and gold kaftan",
+      "description": "A Moroccan kaftan in burgundy and gold. An all-over patterned finish brings depth to this long silhouette, with contrasting borders and a waist belt."
+    },
+    "fr": {
+      "name": "Caftan bordeaux et doré",
+      "description": "Un caftan marocain bordeaux et doré. Un motif sur l’ensemble du vêtement enrichit cette silhouette longue, avec des bordures contrastantes et une ceinture."
+    },
+    "ar": {
+      "name": "قفطان عنابي وذهبي",
+      "description": "قفطان مغربي بلون عنابي وذهبي. نقوش تغطي التصميم وتضيف عمقاً للإطلالة الطويلة مع حواف متباينة وحزام عند الخصر."
+    },
+    "collection": "special"
+  },
+  "49": {
+    "images": [
+      "/media/kaftans-gallery/49-47.jpeg"
+    ],
+    "en": {
+      "name": "Rose pink kaftan",
+      "description": "A Moroccan kaftan in rose pink. A light-catching patterned finish and a defined waist create a refined evening silhouette."
+    },
+    "fr": {
+      "name": "Caftan rose",
+      "description": "Un caftan marocain rose. Un motif aux reflets lumineux et une taille soulignée composent une silhouette de soirée raffinée."
+    },
+    "ar": {
+      "name": "قفطان وردي",
+      "description": "قفطان مغربي بلون وردي. نقوش تعكس الضوء مع خصر محدد تمنح القطعة إطلالة مسائية أنيقة."
+    },
+    "collection": "special"
+  },
+  "50": {
+    "images": [
+      "/media/kaftans-gallery/50-48.jpeg"
+    ],
+    "en": {
+      "name": "Navy blue kaftan",
+      "description": "A Moroccan kaftan in navy blue. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan bleu marine",
+      "description": "Un caftan marocain bleu marine. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أزرق داكن",
+      "description": "قفطان مغربي بلون أزرق داكن. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "51": {
+    "images": [
+      "/media/kaftans-gallery/51-49.jpeg"
+    ],
+    "en": {
+      "name": "Red and gold kaftan",
+      "description": "A Moroccan kaftan in red and gold. Decorative trim frames the front and sleeves, complemented by a coordinating waist belt."
+    },
+    "fr": {
+      "name": "Caftan rouge et doré",
+      "description": "Un caftan marocain rouge et doré. Des bordures décoratives soulignent le devant et les manches, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أحمر وذهبي",
+      "description": "قفطان مغربي بلون أحمر وذهبي. زخارف على الحواف والأكمام مع حزام متناسق عند الخصر."
+    },
+    "collection": "elegant"
+  },
+  "52": {
+    "images": [
+      "/media/kaftans-gallery/52-51.jpeg"
+    ],
+    "en": {
+      "name": "Burgundy and gold kaftan",
+      "description": "A Moroccan kaftan in burgundy and gold. An all-over patterned finish brings depth to this long silhouette, with contrasting borders and a waist belt."
+    },
+    "fr": {
+      "name": "Caftan bordeaux et doré",
+      "description": "Un caftan marocain bordeaux et doré. Un motif sur l’ensemble du vêtement enrichit cette silhouette longue, avec des bordures contrastantes et une ceinture."
+    },
+    "ar": {
+      "name": "قفطان عنابي وذهبي",
+      "description": "قفطان مغربي بلون عنابي وذهبي. نقوش تغطي التصميم وتضيف عمقاً للإطلالة الطويلة مع حواف متباينة وحزام عند الخصر."
+    },
+    "collection": "special"
+  },
+  "53": {
+    "images": [
+      "/media/kaftans-gallery/53-52.jpeg"
+    ],
+    "en": {
+      "name": "Emerald green and gold kaftan",
+      "description": "A Moroccan kaftan in emerald green and gold. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan vert émeraude et doré",
+      "description": "Un caftan marocain vert émeraude et doré. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أخضر زمردي وذهبي",
+      "description": "قفطان مغربي بلون أخضر زمردي وذهبي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "54": {
+    "images": [
+      "/media/kaftans-gallery/54-53.jpeg"
+    ],
+    "en": {
+      "name": "Fuchsia kaftan",
+      "description": "A Moroccan kaftan in fuchsia. Clean lines and a contrasting waist belt create a simple, balanced silhouette."
+    },
+    "fr": {
+      "name": "Caftan fuchsia",
+      "description": "Un caftan marocain fuchsia. Des lignes épurées et une ceinture contrastante dessinent une silhouette sobre et équilibrée."
+    },
+    "ar": {
+      "name": "قفطان فوشيا",
+      "description": "قفطان مغربي بلون فوشيا. خطوط بسيطة وحزام بلون متباين يمنحان القطعة إطلالة متوازنة."
+    },
+    "collection": "elegant"
+  },
+  "55": {
+    "images": [
+      "/media/kaftans-gallery/55-54.jpeg"
+    ],
+    "en": {
+      "name": "Fuchsia kaftan",
+      "description": "A Moroccan kaftan in fuchsia. A light-catching patterned finish and a defined waist create a refined evening silhouette."
+    },
+    "fr": {
+      "name": "Caftan fuchsia",
+      "description": "Un caftan marocain fuchsia. Un motif aux reflets lumineux et une taille soulignée composent une silhouette de soirée raffinée."
+    },
+    "ar": {
+      "name": "قفطان فوشيا",
+      "description": "قفطان مغربي بلون فوشيا. نقوش تعكس الضوء مع خصر محدد تمنح القطعة إطلالة مسائية أنيقة."
+    },
+    "collection": "special"
+  },
+  "56": {
+    "images": [
+      "/media/kaftans-gallery/56-55.jpeg"
+    ],
+    "en": {
+      "name": "Blue and silver kaftan",
+      "description": "A Moroccan kaftan in blue and silver. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan bleu et argenté",
+      "description": "Un caftan marocain bleu et argenté. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أزرق وفضي",
+      "description": "قفطان مغربي بلون أزرق وفضي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "57": {
+    "images": [
+      "/media/kaftans-gallery/57-56.jpeg"
+    ],
+    "en": {
+      "name": "Mint green kaftan",
+      "description": "A Moroccan kaftan in mint green. A light-catching patterned finish and a defined waist create a refined evening silhouette."
+    },
+    "fr": {
+      "name": "Caftan vert menthe",
+      "description": "Un caftan marocain vert menthe. Un motif aux reflets lumineux et une taille soulignée composent une silhouette de soirée raffinée."
+    },
+    "ar": {
+      "name": "قفطان أخضر نعناعي",
+      "description": "قفطان مغربي بلون أخضر نعناعي. نقوش تعكس الضوء مع خصر محدد تمنح القطعة إطلالة مسائية أنيقة."
+    },
+    "collection": "special"
+  },
+  "58": {
+    "images": [
+      "/media/kaftans-gallery/58-57.jpeg"
+    ],
+    "en": {
+      "name": "Black and gold kaftan",
+      "description": "A Moroccan kaftan in black and gold. Clean lines and a contrasting waist belt create a simple, balanced silhouette."
+    },
+    "fr": {
+      "name": "Caftan noir et doré",
+      "description": "Un caftan marocain noir et doré. Des lignes épurées et une ceinture contrastante dessinent une silhouette sobre et équilibrée."
+    },
+    "ar": {
+      "name": "قفطان أسود وذهبي",
+      "description": "قفطان مغربي بلون أسود وذهبي. خطوط بسيطة وحزام بلون متباين يمنحان القطعة إطلالة متوازنة."
+    },
+    "collection": "elegant"
+  },
+  "59": {
+    "images": [
+      "/media/kaftans-gallery/59-58.jpeg"
+    ],
+    "en": {
+      "name": "Blue and silver kaftan",
+      "description": "A Moroccan kaftan in blue and silver. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan bleu et argenté",
+      "description": "Un caftan marocain bleu et argenté. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أزرق وفضي",
+      "description": "قفطان مغربي بلون أزرق وفضي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "60": {
+    "images": [
+      "/media/kaftans-gallery/60-59.jpeg"
+    ],
+    "en": {
+      "name": "Black and gold kaftan",
+      "description": "A Moroccan kaftan in black and gold. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan noir et doré",
+      "description": "Un caftan marocain noir et doré. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أسود وذهبي",
+      "description": "قفطان مغربي بلون أسود وذهبي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "61": {
+    "images": [
+      "/media/kaftans-gallery/61-61.jpeg"
+    ],
+    "en": {
+      "name": "Black and red kaftan",
+      "description": "A Moroccan kaftan in black and red. Clean lines and a contrasting waist belt create a simple, balanced silhouette."
+    },
+    "fr": {
+      "name": "Caftan noir et rouge",
+      "description": "Un caftan marocain noir et rouge. Des lignes épurées et une ceinture contrastante dessinent une silhouette sobre et équilibrée."
+    },
+    "ar": {
+      "name": "قفطان أسود وأحمر",
+      "description": "قفطان مغربي بلون أسود وأحمر. خطوط بسيطة وحزام بلون متباين يمنحان القطعة إطلالة متوازنة."
+    },
+    "collection": "elegant"
+  },
+  "62": {
+    "images": [
+      "/media/kaftans-gallery/62-62.jpeg",
+      "/media/kaftans-gallery/62-63.jpeg"
+    ],
+    "en": {
+      "name": "Teal and gold kaftan",
+      "description": "A Moroccan kaftan in teal and gold. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan bleu canard et doré",
+      "description": "Un caftan marocain bleu canard et doré. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أخضر بترولي وذهبي",
+      "description": "قفطان مغربي بلون أخضر بترولي وذهبي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "63": {
+    "images": [
+      "/media/kaftans-gallery/63-64.jpeg"
+    ],
+    "en": {
+      "name": "Fuchsia kaftan",
+      "description": "A Moroccan kaftan in fuchsia. A light-catching patterned finish and a defined waist create a refined evening silhouette."
+    },
+    "fr": {
+      "name": "Caftan fuchsia",
+      "description": "Un caftan marocain fuchsia. Un motif aux reflets lumineux et une taille soulignée composent une silhouette de soirée raffinée."
+    },
+    "ar": {
+      "name": "قفطان فوشيا",
+      "description": "قفطان مغربي بلون فوشيا. نقوش تعكس الضوء مع خصر محدد تمنح القطعة إطلالة مسائية أنيقة."
+    },
+    "collection": "special"
+  },
+  "64": {
+    "images": [
+      "/media/kaftans-gallery/64-65.jpeg"
+    ],
+    "en": {
+      "name": "Black and silver kaftan",
+      "description": "A Moroccan kaftan in black and silver. A light-catching patterned finish and a defined waist create a refined evening silhouette."
+    },
+    "fr": {
+      "name": "Caftan noir et argenté",
+      "description": "Un caftan marocain noir et argenté. Un motif aux reflets lumineux et une taille soulignée composent une silhouette de soirée raffinée."
+    },
+    "ar": {
+      "name": "قفطان أسود وفضي",
+      "description": "قفطان مغربي بلون أسود وفضي. نقوش تعكس الضوء مع خصر محدد تمنح القطعة إطلالة مسائية أنيقة."
+    },
+    "collection": "special"
+  },
+  "65": {
+    "images": [
+      "/media/kaftans-gallery/65-66.jpeg"
+    ],
+    "en": {
+      "name": "Lilac kaftan",
+      "description": "A Moroccan kaftan in lilac. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan lilas",
+      "description": "Un caftan marocain lilas. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان ليلكي",
+      "description": "قفطان مغربي بلون ليلكي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "66": {
+    "images": [
+      "/media/kaftans-gallery/66-67.jpeg"
+    ],
+    "en": {
+      "name": "Terracotta and gold kaftan",
+      "description": "A Moroccan kaftan in terracotta and gold. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan terracotta et doré",
+      "description": "Un caftan marocain terracotta et doré. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان طوبي وذهبي",
+      "description": "قفطان مغربي بلون طوبي وذهبي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "67": {
+    "images": [
+      "/media/kaftans-gallery/67-68.jpeg"
+    ],
+    "en": {
+      "name": "Forest green kaftan",
+      "description": "A Moroccan kaftan in forest green. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan vert forêt",
+      "description": "Un caftan marocain vert forêt. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أخضر داكن",
+      "description": "قفطان مغربي بلون أخضر داكن. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "68": {
+    "images": [
+      "/media/kaftans-gallery/68-69.jpeg"
+    ],
+    "en": {
+      "name": "Royal blue kaftan",
+      "description": "A Moroccan kaftan in royal blue. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan bleu royal",
+      "description": "Un caftan marocain bleu royal. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أزرق ملكي",
+      "description": "قفطان مغربي بلون أزرق ملكي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "69": {
+    "images": [
+      "/media/kaftans-gallery/69-70.jpeg"
+    ],
+    "en": {
+      "name": "Plum kaftan",
+      "description": "A Moroccan kaftan in plum. An all-over patterned finish brings depth to this long silhouette, with contrasting borders and a waist belt."
+    },
+    "fr": {
+      "name": "Caftan prune",
+      "description": "Un caftan marocain prune. Un motif sur l’ensemble du vêtement enrichit cette silhouette longue, avec des bordures contrastantes et une ceinture."
+    },
+    "ar": {
+      "name": "قفطان برقوقي",
+      "description": "قفطان مغربي بلون برقوقي. نقوش تغطي التصميم وتضيف عمقاً للإطلالة الطويلة مع حواف متباينة وحزام عند الخصر."
+    },
+    "collection": "special"
+  },
+  "70": {
+    "images": [
+      "/media/kaftans-gallery/70-71.jpeg"
+    ],
+    "en": {
+      "name": "Champagne kaftan",
+      "description": "A Moroccan kaftan in champagne. A light-catching patterned finish and a defined waist create a refined evening silhouette."
+    },
+    "fr": {
+      "name": "Caftan champagne",
+      "description": "Un caftan marocain champagne. Un motif aux reflets lumineux et une taille soulignée composent une silhouette de soirée raffinée."
+    },
+    "ar": {
+      "name": "قفطان شامبانيا",
+      "description": "قفطان مغربي بلون شامبانيا. نقوش تعكس الضوء مع خصر محدد تمنح القطعة إطلالة مسائية أنيقة."
+    },
+    "collection": "special"
+  },
+  "71": {
+    "images": [
+      "/media/kaftans-gallery/71-73.jpeg"
+    ],
+    "en": {
+      "name": "Black and silver kaftan",
+      "description": "A Moroccan kaftan in black and silver. A light-catching patterned finish and a defined waist create a refined evening silhouette."
+    },
+    "fr": {
+      "name": "Caftan noir et argenté",
+      "description": "Un caftan marocain noir et argenté. Un motif aux reflets lumineux et une taille soulignée composent une silhouette de soirée raffinée."
+    },
+    "ar": {
+      "name": "قفطان أسود وفضي",
+      "description": "قفطان مغربي بلون أسود وفضي. نقوش تعكس الضوء مع خصر محدد تمنح القطعة إطلالة مسائية أنيقة."
+    },
+    "collection": "special"
+  },
+  "72": {
+    "images": [
+      "/media/kaftans-gallery/72-74.jpeg"
+    ],
+    "en": {
+      "name": "Burgundy and gold kaftan",
+      "description": "A Moroccan kaftan in burgundy and gold. Decorative trim frames the front and sleeves, complemented by a coordinating waist belt."
+    },
+    "fr": {
+      "name": "Caftan bordeaux et doré",
+      "description": "Un caftan marocain bordeaux et doré. Des bordures décoratives soulignent le devant et les manches, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان عنابي وذهبي",
+      "description": "قفطان مغربي بلون عنابي وذهبي. زخارف على الحواف والأكمام مع حزام متناسق عند الخصر."
+    },
+    "collection": "elegant"
+  },
+  "73": {
+    "images": [
+      "/media/kaftans-gallery/73-75.jpeg"
+    ],
+    "en": {
+      "name": "Mauve kaftan",
+      "description": "A Moroccan kaftan in mauve. A light-catching patterned finish and a defined waist create a refined evening silhouette."
+    },
+    "fr": {
+      "name": "Caftan mauve",
+      "description": "Un caftan marocain mauve. Un motif aux reflets lumineux et une taille soulignée composent une silhouette de soirée raffinée."
+    },
+    "ar": {
+      "name": "قفطان موف",
+      "description": "قفطان مغربي بلون موف. نقوش تعكس الضوء مع خصر محدد تمنح القطعة إطلالة مسائية أنيقة."
+    },
+    "collection": "special"
+  },
+  "74": {
+    "images": [
+      "/media/kaftans-gallery/74-76.jpeg"
+    ],
+    "en": {
+      "name": "Burgundy and gold kaftan",
+      "description": "A Moroccan kaftan in burgundy and gold. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan bordeaux et doré",
+      "description": "Un caftan marocain bordeaux et doré. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان عنابي وذهبي",
+      "description": "قفطان مغربي بلون عنابي وذهبي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "75": {
+    "images": [
+      "/media/kaftans-gallery/75-77.jpeg"
+    ],
+    "en": {
+      "name": "Royal blue kaftan",
+      "description": "A Moroccan kaftan in royal blue. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan bleu royal",
+      "description": "Un caftan marocain bleu royal. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أزرق ملكي",
+      "description": "قفطان مغربي بلون أزرق ملكي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "76": {
+    "images": [
+      "/media/kaftans-gallery/76-78.jpeg"
+    ],
+    "en": {
+      "name": "Raspberry kaftan",
+      "description": "A Moroccan kaftan in raspberry. Clean lines and a contrasting waist belt create a simple, balanced silhouette."
+    },
+    "fr": {
+      "name": "Caftan framboise",
+      "description": "Un caftan marocain framboise. Des lignes épurées et une ceinture contrastante dessinent une silhouette sobre et équilibrée."
+    },
+    "ar": {
+      "name": "قفطان توتي",
+      "description": "قفطان مغربي بلون توتي. خطوط بسيطة وحزام بلون متباين يمنحان القطعة إطلالة متوازنة."
+    },
+    "collection": "elegant"
+  },
+  "77": {
+    "images": [
+      "/media/kaftans-gallery/77-79.jpeg"
+    ],
+    "en": {
+      "name": "Pearl grey and gold kaftan",
+      "description": "A Moroccan kaftan in pearl grey and gold. Decorative trim frames the front and sleeves, complemented by a coordinating waist belt."
+    },
+    "fr": {
+      "name": "Caftan gris perle et doré",
+      "description": "Un caftan marocain gris perle et doré. Des bordures décoratives soulignent le devant et les manches, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان رمادي لؤلؤي وذهبي",
+      "description": "قفطان مغربي بلون رمادي لؤلؤي وذهبي. زخارف على الحواف والأكمام مع حزام متناسق عند الخصر."
+    },
+    "collection": "elegant"
+  },
+  "78": {
+    "images": [
+      "/media/kaftans-gallery/78-80.jpeg"
+    ],
+    "en": {
+      "name": "Ivory and gold kaftan",
+      "description": "A Moroccan kaftan in ivory and gold. Decorative trim frames the front and sleeves, complemented by a coordinating waist belt."
+    },
+    "fr": {
+      "name": "Caftan ivoire et doré",
+      "description": "Un caftan marocain ivoire et doré. Des bordures décoratives soulignent le devant et les manches, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان عاجي وذهبي",
+      "description": "قفطان مغربي بلون عاجي وذهبي. زخارف على الحواف والأكمام مع حزام متناسق عند الخصر."
+    },
+    "collection": "elegant"
+  },
+  "79": {
+    "images": [
+      "/media/kaftans-gallery/79-83.jpeg"
+    ],
+    "en": {
+      "name": "Burgundy and gold kaftan",
+      "description": "A Moroccan kaftan in burgundy and gold. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan bordeaux et doré",
+      "description": "Un caftan marocain bordeaux et doré. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان عنابي وذهبي",
+      "description": "قفطان مغربي بلون عنابي وذهبي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  },
+  "80": {
+    "images": [
+      "/media/kaftans-gallery/80-84.jpeg"
+    ],
+    "en": {
+      "name": "Forest green and orange kaftan",
+      "description": "A Moroccan kaftan in forest green and orange. Clean lines and a contrasting waist belt create a simple, balanced silhouette."
+    },
+    "fr": {
+      "name": "Caftan vert forêt et orange",
+      "description": "Un caftan marocain vert forêt et orange. Des lignes épurées et une ceinture contrastante dessinent une silhouette sobre et équilibrée."
+    },
+    "ar": {
+      "name": "قفطان أخضر داكن وبرتقالي",
+      "description": "قفطان مغربي بلون أخضر داكن وبرتقالي. خطوط بسيطة وحزام بلون متباين يمنحان القطعة إطلالة متوازنة."
+    },
+    "collection": "elegant"
+  },
+  "81": {
+    "images": [
+      "/media/kaftans-gallery/81-85.jpeg"
+    ],
+    "en": {
+      "name": "Rose pink kaftan",
+      "description": "A Moroccan kaftan in rose pink. A light-catching patterned finish and a defined waist create a refined evening silhouette."
+    },
+    "fr": {
+      "name": "Caftan rose",
+      "description": "Un caftan marocain rose. Un motif aux reflets lumineux et une taille soulignée composent une silhouette de soirée raffinée."
+    },
+    "ar": {
+      "name": "قفطان وردي",
+      "description": "قفطان مغربي بلون وردي. نقوش تعكس الضوء مع خصر محدد تمنح القطعة إطلالة مسائية أنيقة."
+    },
+    "collection": "special"
+  },
+  "82": {
+    "images": [
+      "/media/kaftans-gallery/82-86.jpeg"
+    ],
+    "en": {
+      "name": "Emerald green and gold kaftan",
+      "description": "A Moroccan kaftan in emerald green and gold. Decorative trim frames the front and sleeves, complemented by a coordinating waist belt."
+    },
+    "fr": {
+      "name": "Caftan vert émeraude et doré",
+      "description": "Un caftan marocain vert émeraude et doré. Des bordures décoratives soulignent le devant et les manches, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أخضر زمردي وذهبي",
+      "description": "قفطان مغربي بلون أخضر زمردي وذهبي. زخارف على الحواف والأكمام مع حزام متناسق عند الخصر."
+    },
+    "collection": "elegant"
+  },
+  "1": {
+    "images": [
+      "/media/kaftans-gallery/1-87.jpeg"
+    ]
+  },
+  "83": {
+    "images": [
+      "/media/kaftans-gallery/83-88.jpeg"
+    ],
+    "en": {
+      "name": "Blush pink kaftan",
+      "description": "A Moroccan kaftan in blush pink. A light-catching patterned finish and a defined waist create a refined evening silhouette."
+    },
+    "fr": {
+      "name": "Caftan rose poudré",
+      "description": "Un caftan marocain rose poudré. Un motif aux reflets lumineux et une taille soulignée composent une silhouette de soirée raffinée."
+    },
+    "ar": {
+      "name": "قفطان وردي فاتح",
+      "description": "قفطان مغربي بلون وردي فاتح. نقوش تعكس الضوء مع خصر محدد تمنح القطعة إطلالة مسائية أنيقة."
+    },
+    "collection": "special"
+  },
+  "84": {
+    "images": [
+      "/media/kaftans-gallery/84-90.jpeg"
+    ],
+    "en": {
+      "name": "Taupe kaftan",
+      "description": "A Moroccan kaftan in taupe. Clean lines and a contrasting waist belt create a simple, balanced silhouette."
+    },
+    "fr": {
+      "name": "Caftan taupe",
+      "description": "Un caftan marocain taupe. Des lignes épurées et une ceinture contrastante dessinent une silhouette sobre et équilibrée."
+    },
+    "ar": {
+      "name": "قفطان رمادي بني",
+      "description": "قفطان مغربي بلون رمادي بني. خطوط بسيطة وحزام بلون متباين يمنحان القطعة إطلالة متوازنة."
+    },
+    "collection": "elegant"
+  },
+  "85": {
+    "images": [
+      "/media/kaftans-gallery/85-91.jpeg"
+    ],
+    "en": {
+      "name": "Navy blue kaftan",
+      "description": "A Moroccan kaftan in navy blue. An all-over patterned finish brings depth to this long silhouette, with contrasting borders and a waist belt."
+    },
+    "fr": {
+      "name": "Caftan bleu marine",
+      "description": "Un caftan marocain bleu marine. Un motif sur l’ensemble du vêtement enrichit cette silhouette longue, avec des bordures contrastantes et une ceinture."
+    },
+    "ar": {
+      "name": "قفطان أزرق داكن",
+      "description": "قفطان مغربي بلون أزرق داكن. نقوش تغطي التصميم وتضيف عمقاً للإطلالة الطويلة مع حواف متباينة وحزام عند الخصر."
+    },
+    "collection": "special"
+  },
+  "86": {
+    "images": [
+      "/media/kaftans-gallery/86-92.jpeg"
+    ],
+    "en": {
+      "name": "Black and gold kaftan",
+      "description": "A Moroccan kaftan in black and gold. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
+    },
+    "fr": {
+      "name": "Caftan noir et doré",
+      "description": "Un caftan marocain noir et doré. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
+    },
+    "ar": {
+      "name": "قفطان أسود وذهبي",
+      "description": "قفطان مغربي بلون أسود وذهبي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
+    },
+    "collection": "featured"
+  }
+}

@@ -17,12 +17,12 @@ export function HeroSection({
 
   return (
     <section className="relative overflow-hidden">
-      <div className="section-shell grid gap-10 py-10 lg:grid-cols-[0.95fr,1.05fr] lg:py-16">
+      <div className="section-shell grid gap-10 py-10 lg:grid-cols-[0.95fr,1.05fr] lg:py-12">
         <div className="flex flex-col justify-center">
           <span className="inline-flex w-fit rounded-full border border-[#d7c1a0] bg-white/75 px-4 py-2 text-xs font-semibold uppercase tracking-[0.35em] text-terracotta">
             {t.hero.eyebrow}
           </span>
-          <h1 className="mt-6 max-w-2xl font-[var(--font-display)] text-6xl leading-[0.92] text-ink md:text-7xl">
+          <h1 className="mt-6 max-w-2xl font-[var(--font-display)] text-5xl leading-[1.04] text-ink md:text-6xl">
             {t.hero.title}
           </h1>
           <p className="mt-6 max-w-xl text-base leading-8 text-[#5d4f49] md:text-lg">
@@ -45,11 +45,12 @@ export function HeroSection({
               alt={featured.name}
               width={960}
               height={1280}
-              className="arch-frame h-[560px] w-full object-cover"
+              sizes="(max-width: 1023px) 100vw, 50vw"
+              className="arch-frame h-[420px] w-full object-cover sm:h-[540px]"
               priority
             />
           </div>
-          <div className="luxury-card pattern-panel absolute -bottom-6 left-6 max-w-xs p-5">
+          <div className="luxury-card pattern-panel absolute bottom-4 start-4 end-4 max-w-xs p-5">
             <p className="text-xs font-semibold uppercase tracking-[0.32em] text-terracotta">
               {t.common.featuredCollection}
             </p>

@@ -1,3 +1,4 @@
+import { ContactForm } from "@/components/sections/contact-form";
 import { dictionary, isLocale } from "@/lib/i18n";
 import { createPageMetadata } from "@/lib/metadata";
 import { siteConfig } from "@/lib/site";
@@ -24,8 +25,8 @@ export default function ContactPage({ params }: { params: { locale: string } }) 
           </h1>
           <p className="mt-6 text-base leading-8 text-[#5d4f49]">{t.contact.intro}</p>
           <div className="mt-8 space-y-3 text-sm text-[#5d4f49]">
-            <p>{siteConfig.email}</p>
-            <p>{siteConfig.phone}</p>
+            <a className="block underline underline-offset-4" href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>
+            <a className="block" href={`tel:${siteConfig.phone}`}>{siteConfig.phone}</a>
             <a
               href={siteConfig.whatsapp}
               target="_blank"
@@ -37,15 +38,7 @@ export default function ContactPage({ params }: { params: { locale: string } }) 
           </div>
         </div>
 
-        <form className="luxury-card space-y-4 p-8">
-          <input className="input-base" placeholder={t.contact.form.name} />
-          <input className="input-base" placeholder={t.contact.form.email} />
-          <input className="input-base" placeholder={t.contact.form.country} />
-          <textarea className="input-base min-h-40" placeholder={t.contact.form.message} />
-          <button type="submit" className="btn-primary">
-            {t.contact.form.send}
-          </button>
-        </form>
+        <ContactForm locale={locale} />
       </div>
     </div>
   );

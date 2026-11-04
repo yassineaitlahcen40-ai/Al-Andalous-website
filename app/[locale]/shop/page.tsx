@@ -1,4 +1,4 @@
-import { ProductGrid } from "@/components/shop/product-grid";
+import { ShopBrowser } from "@/components/shop/shop-browser";
 import { dictionary, isLocale } from "@/lib/i18n";
 import { createPageMetadata } from "@/lib/metadata";
 import { getProducts } from "@/lib/products";
@@ -25,7 +25,7 @@ export default function ShopPage({ params }: { params: { locale: string } }) {
         </h1>
         <p className="mt-5 text-base leading-8 text-[#5d4f49]">{t.shop.description}</p>
       </div>
-      <ProductGrid locale={locale} products={products} />
+      <ShopBrowser locale={locale} products={products} />
     </div>
   );
 }

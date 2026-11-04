@@ -16,28 +16,29 @@ export function ProductCard({
   const t = dictionary[locale];
 
   return (
-    <article className="group luxury-card overflow-hidden">
-      <div className="relative overflow-hidden">
+    <article className="group product-card luxury-card overflow-hidden">
+      <Link href={getLocalePath(locale, `/product/${product.id}`)} aria-label={product.name} className="relative block overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-t from-ink/15 via-transparent to-transparent opacity-0 transition group-hover:opacity-100" />
         <Image
           src={product.imageUrl}
           alt={product.name}
           width={960}
           height={1280}
-          className="h-[420px] w-full object-cover transition duration-700 group-hover:scale-105"
+          sizes="(max-width: 767px) 100vw, (max-width: 1279px) 50vw, 33vw"
+          className="aspect-[3/4] w-full object-cover transition duration-700 group-hover:scale-[1.03]"
         />
-      </div>
+      </Link>
       <div className="space-y-4 p-5">
         <div className="flex items-start justify-between gap-4">
           <div>
             <h3 className="font-[var(--font-display)] text-3xl leading-none text-ink">
-              {product.name}
+              <Link href={getLocalePath(locale, `/product/${product.id}`)}>{product.name}</Link>
             </h3>
             <p className="mt-2 line-clamp-2 text-sm leading-6 text-[#645753]">
               {product.excerpt}
             </p>
           </div>
-          <span className="rounded-full bg-[#f7efe1] px-3 py-2 text-sm font-semibold text-merlot">
+          <span className="shrink-0 whitespace-nowrap rounded-lg bg-[#edf2ec] px-3 py-2 text-sm font-semibold text-merlot">
             {formatCurrency(product.defaultPrice, locale)}
           </span>
         </div>

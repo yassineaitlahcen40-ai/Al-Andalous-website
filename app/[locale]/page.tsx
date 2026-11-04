@@ -2,7 +2,9 @@ import { HeroSection } from "@/components/sections/hero-section";
 import { NewsletterSection } from "@/components/sections/newsletter-section";
 import { SectionHeading } from "@/components/sections/section-heading";
 import { StorySection } from "@/components/sections/story-section";
-import { TestimonialsSection } from "@/components/sections/testimonials-section";
+import Link from "next/link";
+import { getLocalePath } from "@/lib/site";
+import { storefront } from "@/lib/storefront";
 import { ProductGrid } from "@/components/shop/product-grid";
 import { dictionary, isLocale } from "@/lib/i18n";
 import { createPageMetadata } from "@/lib/metadata";
@@ -45,6 +47,7 @@ export default function HomePage({ params }: { params: { locale: string } }) {
           text={t.shop.description}
         />
         <ProductGrid locale={locale} products={products.slice(0, 3)} />
+        <div className="mt-8 text-center"><Link href={getLocalePath(locale, "/shop")} className="btn-secondary">{storefront(locale).all}</Link></div>
       </section>
 
       <StorySection locale={locale} />
@@ -58,7 +61,7 @@ export default function HomePage({ params }: { params: { locale: string } }) {
         <ProductGrid locale={locale} products={groups.elegant.slice(0, 3)} />
       </section>
 
-      <TestimonialsSection locale={locale} />
+
       <NewsletterSection locale={locale} />
     </>
   );
