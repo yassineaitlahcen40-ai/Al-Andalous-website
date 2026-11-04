@@ -6,7 +6,8 @@ import { listOrders, publicOrderNumber } from "@/lib/orders";
 import { ORDER_STATUSES } from "@/lib/order-types";
 import { formatCurrency } from "@/lib/utils";
 
-export default async function AdminOrdersPage({ searchParams }: { searchParams: { search?: string; status?: string } }) {
+export default async function AdminOrdersPage({ searchParams: searchParamsPromise }: { searchParams: Promise<{ search?: string; status?: string }> }) {
+  const searchParams = await searchParamsPromise;
   await requireAdminPage();
   let orders;
   try {

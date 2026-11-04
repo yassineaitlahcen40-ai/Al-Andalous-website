@@ -36,7 +36,7 @@ export async function notifyNewOrder(order: OrderRecord) {
         html: `<h1>New Cash on Delivery order</h1><p><strong>Order:</strong> ${escapeHtml(orderCode)}</p><p><strong>Customer:</strong> ${escapeHtml(order.customerName)}</p><p><strong>Phone:</strong> ${escapeHtml(order.customerPhone)}</p><p><strong>City:</strong> ${escapeHtml(order.city)}</p><p><strong>Address:</strong> ${escapeHtml(order.addressLine1)} ${escapeHtml(order.addressLine2 || "")}, ${escapeHtml(order.region)}, ${escapeHtml(order.postalCode)}</p><p><strong>Items:</strong><br>${order.items.map((item) => `${escapeHtml(item.name)} | Size: ${escapeHtml(item.size)} | Qty: ${item.quantity} | ${item.lineTotal} MAD`).join("<br>")}</p><p><strong>Total:</strong> ${order.total} MAD</p><p><strong>Payment:</strong> Cash on Delivery</p><p><a href="${escapeHtml(`${orderUrl()}/${order.id}`)}">Open order in admin</a></p>`
       });
     } catch (error) {
-      console.error("Order email notification failed", error);
+      console.error("Order email notification failed");
       failures.push("email");
     }
   }
@@ -55,7 +55,7 @@ export async function notifyNewOrder(order: OrderRecord) {
       const body = `NEW ALANDALOUS ORDER\nOrder: ${orderCode}\nCustomer: ${order.customerName}\nPhone: ${order.customerPhone}\nCity: ${order.city}\nTotal: ${order.total} MAD\nPayment: Cash on Delivery\nOpen: ${orderUrl()}/${order.id}`;
       await client.messages.create({ from: fromNumber, to: phone, body });
     } catch (error) {
-      console.error("Order phone notification failed", error);
+      console.error("Order phone notification failed");
       failures.push("phone");
     }
   }

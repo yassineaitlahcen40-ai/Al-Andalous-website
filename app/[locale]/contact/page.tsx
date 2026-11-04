@@ -4,12 +4,14 @@ import { createPageMetadata } from "@/lib/metadata";
 import { siteConfig } from "@/lib/site";
 import type { Locale } from "@/lib/types";
 
-export async function generateMetadata({ params }: { params: { locale: string } }) {
+export async function generateMetadata({ params: paramsPromise }: { params: Promise<{ locale: string }> }) {
+  const params = await paramsPromise;
   const locale = isLocale(params.locale) ? params.locale : "en";
   return createPageMetadata(locale, "Contact");
 }
 
-export default function ContactPage({ params }: { params: { locale: string } }) {
+export default async function ContactPage({ params: paramsPromise }: { params: Promise<{ locale: string }> }) {
+  const params = await paramsPromise;
   const locale = (isLocale(params.locale) ? params.locale : "en") as Locale;
   const t = dictionary[locale];
 

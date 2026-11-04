@@ -9,20 +9,22 @@ import { getProductById, getRelatedProducts } from "@/lib/products";
 import type { Locale } from "@/lib/types";
 
 export async function generateMetadata({
-  params
+  params: paramsPromise
 }: {
-  params: { locale: string; id: string };
+  params: Promise<{ locale: string; id: string }>;
 }) {
+  const params = await paramsPromise;
   const locale = isLocale(params.locale) ? params.locale : "en";
   const product = getProductById(params.id, locale as Locale);
   return createPageMetadata(locale, product?.name || "Product", product?.excerpt);
 }
 
-export default function ProductPage({
-  params
+export default async function ProductPage({
+  params: paramsPromise
 }: {
-  params: { locale: string; id: string };
+  params: Promise<{ locale: string; id: string }>;
 }) {
+  const params = await paramsPromise;
   const locale = (isLocale(params.locale) ? params.locale : "en") as Locale;
   const product = getProductById(params.id, locale);
 

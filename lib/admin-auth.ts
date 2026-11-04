@@ -18,7 +18,7 @@ export async function verifyAdminCredentials(email: string, password: string) {
   const configuredEmail = process.env.ADMIN_EMAIL?.trim().toLowerCase();
   const passwordHash = process.env.ADMIN_PASSWORD_HASH;
 
-  if (!configuredEmail || !passwordHash) {
+  if (!configuredEmail || !passwordHash || !process.env.AUTH_SECRET || process.env.AUTH_SECRET.length < 32 || Buffer.byteLength(password) > 72) {
     return false;
   }
 
@@ -32,7 +32,7 @@ export async function createAdminSession(email: string) {
     .setExpirationTime(`${SESSION_TTL}s`)
     .sign(getSecret());
 
-  cookies().set(COOKIE_NAME, token, {
+  (await cookies()).set(COOKIE_NAME, token, {
     httpOnly: true,
     secure: process.env.NODE_ENV === "production",
     sameSite: "lax",
@@ -41,12 +41,12 @@ export async function createAdminSession(email: string) {
   });
 }
 
-export function clearAdminSession() {
-  cookies().set(COOKIE_NAME, "", { httpOnly: true, expires: new Date(0), path: "/" });
+export async function clearAdminSession() {
+  (await cookies()).set(COOKIE_NAME, "", { httpOnly: true, expires: new Date(0), path: "/" });
 }
 
 export async function getAdminSession() {
-  const token = cookies().get(COOKIE_NAME)?.value;
+  const token = (await cookies()).get(COOKIE_NAME)?.value;
   if (!token) {
     return null;
   }

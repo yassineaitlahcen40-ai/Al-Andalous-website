@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { FormEvent, useEffect, useRef, useState } from "react";
+import { FormEvent, useRef, useState } from "react";
 
 import { dictionary } from "@/lib/i18n";
 import { getLocalePath } from "@/lib/site";
@@ -34,7 +34,7 @@ const emptyCustomer: Customer = {
   postalCode: ""
 };
 
-export function CheckoutClient({ locale }: { locale: Locale }) {
+export function CheckoutClient({ locale, available = false }: { locale: Locale; available?: boolean }) {
   const t = dictionary[locale];
   const { items, subtotal, clearCart } = useCart();
   const [customer, setCustomer] = useState(emptyCustomer);
@@ -46,13 +46,6 @@ export function CheckoutClient({ locale }: { locale: Locale }) {
   const idempotencyKey = useRef(`order_${crypto.randomUUID()}`);
   const total = subtotal;
 
-  useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-    if (params.get("status") === "success") {
-      setOrderNumber(params.get("order") || "");
-      setConfirmedTotal(Number(params.get("total")) || null);
-    }
-  }, []);
 
   function updateCustomer(field: keyof Customer, value: string) {
     setCustomer((current) => ({ ...current, [field]: value }));
@@ -62,6 +55,7 @@ export function CheckoutClient({ locale }: { locale: Locale }) {
     event.preventDefault();
     setError("");
 
+    if (!available) return;
     if (!items.length) {
       setError(t.common.emptyCart);
       return;
@@ -122,6 +116,8 @@ export function CheckoutClient({ locale }: { locale: Locale }) {
   }
 
   if (!items.length) return <div className="section-shell py-16"><div className="luxury-card p-12 text-center"><h1 className="font-[var(--font-display)] text-4xl">{t.common.emptyCart}</h1><Link href={getLocalePath(locale, "/shop")} className="btn-primary mt-6">{t.common.startShopping}</Link></div></div>;
+
+  if (!available) return <div className="section-shell py-16"><div className="luxury-card mx-auto max-w-2xl p-8 text-center"><h1 className="font-[var(--font-display)] text-4xl">{locale === "ar" ? "الطلبات غير متاحة بعد" : locale === "fr" ? "Les commandes ne sont pas encore disponibles" : "Ordering is not available yet"}</h1><p className="mt-4">{locale === "ar" ? "تواصلي مع المشغل للمساعدة. سلتك محفوظة." : locale === "fr" ? "Contactez notre atelier. Votre panier reste enregistré." : "Contact the atelier for help. Your bag is saved."}</p><Link href={getLocalePath(locale, "/contact")} className="btn-primary mt-6">{t.nav.contact}</Link></div></div>;
 
   return (
     <div className="section-shell py-16">

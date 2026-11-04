@@ -3,12 +3,14 @@ import { dictionary, isLocale } from "@/lib/i18n";
 import { createPageMetadata } from "@/lib/metadata";
 import type { Locale } from "@/lib/types";
 
-export async function generateMetadata({ params }: { params: { locale: string } }) {
+export async function generateMetadata({ params: paramsPromise }: { params: Promise<{ locale: string }> }) {
+  const params = await paramsPromise;
   const locale = isLocale(params.locale) ? params.locale : "en";
   return createPageMetadata(locale, "Cart");
 }
 
-export default function CartPage({ params }: { params: { locale: string } }) {
+export default async function CartPage({ params: paramsPromise }: { params: Promise<{ locale: string }> }) {
+  const params = await paramsPromise;
   const locale = (isLocale(params.locale) ? params.locale : "en") as Locale;
 
   return (

@@ -11,9 +11,11 @@ export class DatabaseNotConfiguredError extends Error {
   }
 }
 
-export const sql = postgres(databaseUrl || "postgres://invalid:invalid@invalid.invalid/invalid", {
-  ssl: databaseUrl?.includes("localhost") ? false : "require",
-  max: 5,
+export const sql = postgres(databaseUrl || "postgres://invalid.invalid/invalid", {
+  ssl: databaseUrl && ["localhost", "127.0.0.1", "[::1]"].includes(new URL(databaseUrl).hostname) ? false : { rejectUnauthorized: true },
+  max: 2,
+  idle_timeout: 20,
+  connect_timeout: 10,
   prepare: false
 });
 

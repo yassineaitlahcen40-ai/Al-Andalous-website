@@ -19,6 +19,7 @@ export async function insertOrder(input: {
 }) {
   requireDatabase();
   return sql.begin(async (transaction) => {
+    await transaction`SELECT pg_advisory_xact_lock(hashtext(${input.idempotencyKey}))`;
     const existing = await transaction`SELECT * FROM orders WHERE idempotency_key = ${input.idempotencyKey} LIMIT 1`;
     if (existing[0]) return toOrderRecord(existing[0] as Record<string, unknown>);
 

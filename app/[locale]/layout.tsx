@@ -4,13 +4,14 @@ import { PageShell } from "@/components/ui/page-shell";
 import { getDirection, isLocale } from "@/lib/i18n";
 import type { Locale } from "@/lib/types";
 
-export default function LocaleLayout({
+export default async function LocaleLayout({
   children,
-  params
+  params: paramsPromise
 }: {
   children: React.ReactNode;
-  params: { locale: string };
+  params: Promise<{ locale: string }>;
 }) {
+  const params = await paramsPromise;
   if (!isLocale(params.locale)) {
     notFound();
   }

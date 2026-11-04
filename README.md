@@ -1,6 +1,6 @@
 # Al Andalous
 
-Premium multilingual e-commerce website for a Moroccan kaftan brand, built with Next.js, React, TypeScript, and Tailwind CSS.
+Premium multilingual e-commerce website for a Moroccan kaftan brand, built with Next.js 16, React 19, TypeScript, and Tailwind CSS.
 
 ## Features
 
@@ -35,7 +35,7 @@ sizes-prices/
 
 ## Install
 
-1. Install Node.js 18.18+ or Node.js 20+.
+1. Install Node.js 24.x.
 2. Install dependencies:
 
 ```bash
@@ -159,10 +159,10 @@ Copy `config/environment.example` to `.env.local` and configure:
 - `ADMIN_PASSWORD_HASH`: generate it without putting a plaintext password in source control:
 
 ```bash
-node scripts/hash-password.mjs
+npm run admin:setup
 ```
 
-Paste the resulting bcrypt hash into `ADMIN_PASSWORD_HASH`.
+The helper creates an ignored `.env.admin.local` with fresh admin configuration; copy its values privately into hosting secrets. It does not print the password or hash.
 
 ### Database migration
 
@@ -213,8 +213,8 @@ The contact form opens a draft in the visitor's email application. Collection ad
 
 Generated build output, TypeScript caches, dependency directories, local databases, logs and `.env` files are ignored. The committed environment template contains variable names with empty values only.
 
-### Security follow-up before launch
+### First public launch
 
-A database connection string was removed from the admin setup message. It existed in the original repository history: rotate that database user's credentials at the provider and update local/hosting secrets. This commit does not rewrite repository history. Coordinate any history cleanup separately.
+See [docs/LAUNCH.md](docs/LAUNCH.md) for the current capability audit, compromised-credential response, Vercel Pro + Neon setup, costs, exact empty environment placeholders and beginner dashboard steps. No cloud service is assumed to exist. Do not reuse any historical database credentials. Automatic Git deployments are disabled in vercel.json until a separate launch decision.
 
-The production dependency audit reported six advisories (one critical, four high, one moderate), including a critical Next.js advisory. Its suggested framework fix requires a major-version upgrade; plan that migration and rerun the audit and application checks before public launch.
+The reviewed dependency upgrade uses Next.js 16.4.5 and React 19.3.1; run npm audit again before launch. Local tools include npm run admin:setup (hidden password input, no secrets printed), npm run db:migrate, npm run env:check -- --production, npm test and npm run test:smoke. No database is required to build or browse the catalogue.

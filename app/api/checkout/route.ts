@@ -1,3 +1,4 @@
+import { isDatabaseConfigured } from "@/lib/db";
 import { NextResponse } from "next/server";
 import { randomUUID } from "node:crypto";
 
@@ -35,6 +36,7 @@ function clean(value: unknown, maxLength = 240) {
 }
 
 export async function POST(request: Request) {
+  if (!isDatabaseConfigured) return NextResponse.json({ error: "Ordering is not available yet. Please contact the atelier." }, { status: 503 });
   let body: CheckoutRequest;
 
   try {
@@ -74,9 +76,9 @@ export async function POST(request: Request) {
 
   const products = getProducts(body.locale);
   const orderItems = items.map((item) => {
-    const product = products.find((entry) => entry.id === clean(item.id, 40));
-    const size = product?.sizes.find((entry) => entry.size === clean(item.size, 10));
-    const quantity = Number(item.quantity);
+    const product = products.find((entry) => entry.id === clean(item?.id, 40));
+    const size = product?.sizes.find((entry) => entry.size === clean(item?.size, 10));
+    const quantity = Number(item?.quantity);
 
     if (!product || !size || !Number.isInteger(quantity) || quantity < 1 || quantity > 20) {
       return null;
@@ -123,7 +125,7 @@ export async function POST(request: Request) {
     try {
       await notifyNewOrder(order);
     } catch (error) {
-      console.error("Order notification pipeline failed after order creation", error);
+      console.error("Order notification pipeline failed after order creation");
     }
 
     return NextResponse.json({
@@ -133,7 +135,7 @@ export async function POST(request: Request) {
       message: "Your order has been received. We will contact you to confirm delivery details."
     });
   } catch (error) {
-    console.error("Order creation failed", error);
+    console.error("Order creation failed");
     return NextResponse.json({ error: "We could not save your order. Please try again." }, { status: 503 });
   }
 }

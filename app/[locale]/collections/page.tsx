@@ -5,12 +5,14 @@ import { createPageMetadata } from "@/lib/metadata";
 import { getCollectionGroups } from "@/lib/products";
 import type { Locale } from "@/lib/types";
 
-export async function generateMetadata({ params }: { params: { locale: string } }) {
+export async function generateMetadata({ params: paramsPromise }: { params: Promise<{ locale: string }> }) {
+  const params = await paramsPromise;
   const locale = isLocale(params.locale) ? params.locale : "en";
   return createPageMetadata(locale, "Collections");
 }
 
-export default function CollectionsPage({ params }: { params: { locale: string } }) {
+export default async function CollectionsPage({ params: paramsPromise }: { params: Promise<{ locale: string }> }) {
+  const params = await paramsPromise;
   const locale = (isLocale(params.locale) ? params.locale : "en") as Locale;
   const t = dictionary[locale];
   const groups = getCollectionGroups(locale);

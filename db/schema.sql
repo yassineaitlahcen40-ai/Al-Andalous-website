@@ -1,4 +1,4 @@
-CREATE EXTENSION IF NOT EXISTS pgcrypto;
+-- PostgreSQL 17: gen_random_uuid() is built in; no privileged extension is required.
 
 CREATE SEQUENCE IF NOT EXISTS order_number_seq START WITH 1001;
 

@@ -9,7 +9,7 @@ const additions = additionsJson as Record<string, { images: string[]; collection
 const root = process.cwd();
 
 function findFirstExistingDirectory(candidates: string[]) {
-  return candidates.find((candidate) => fs.existsSync(path.join(root, candidate)));
+  return candidates.find((candidate) => fs.existsSync(/*turbopackIgnore: true*/ path.join(/*turbopackIgnore: true*/ root, candidate)));
 }
 
 const IMAGE_DIR = "kaftans-pics";
@@ -18,13 +18,13 @@ const DESCRIPTION_DIR =
 const SIZE_DIR = "sizes-prices";
 
 function readDirectorySafe(relativePath: string) {
-  const fullPath = path.join(root, relativePath);
+  const fullPath = path.join(/*turbopackIgnore: true*/ root, relativePath);
 
-  if (!fs.existsSync(fullPath)) {
+  if (!fs.existsSync(/*turbopackIgnore: true*/ fullPath)) {
     return [];
   }
 
-  return fs.readdirSync(fullPath);
+  return fs.readdirSync(/*turbopackIgnore: true*/ fullPath);
 }
 
 function resolveImageFile(id: string) {
@@ -33,16 +33,16 @@ function resolveImageFile(id: string) {
 }
 
 function parseDescriptionFile(id: string) {
-  const filePath = path.join(root, DESCRIPTION_DIR, `${id}.txt`);
+  const filePath = path.join(/*turbopackIgnore: true*/ root, DESCRIPTION_DIR, `${id}.txt`);
 
-  if (!fs.existsSync(filePath)) {
+  if (!fs.existsSync(/*turbopackIgnore: true*/ filePath)) {
     return {
       name: `Kaftan ${id}`,
       description: "A timeless Moroccan kaftan that combines traditional elegance with contemporary refinement. Perfect for special occasions and celebrations."
     };
   }
 
-  const raw = fs.readFileSync(filePath, "utf8").trim();
+  const raw = fs.readFileSync(/*turbopackIgnore: true*/ filePath, "utf8").trim();
   const lines = raw.split(/\r?\n/).map((line) => line.trim());
   const nonEmpty = lines.filter(Boolean);
   const [name, ...body] = nonEmpty;
@@ -152,16 +152,16 @@ function getLocalizedDescription(id: string, locale: Locale) {
 }
 
 function parseSizesFile(id: string): SizePrice[] {
-  const filePath = path.join(root, SIZE_DIR, `${id}.txt`);
+  const filePath = path.join(/*turbopackIgnore: true*/ root, SIZE_DIR, `${id}.txt`);
 
-  if (!fs.existsSync(filePath)) {
+  if (!fs.existsSync(/*turbopackIgnore: true*/ filePath)) {
     return [
       { size: "S", price: 0 },
       { size: "L", price: 0 }
     ];
   }
 
-  const raw = fs.readFileSync(filePath, "utf8");
+  const raw = fs.readFileSync(/*turbopackIgnore: true*/ filePath, "utf8");
 
   return raw
     .split(/\r?\n/)

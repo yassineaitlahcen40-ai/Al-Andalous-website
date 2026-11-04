@@ -12,8 +12,9 @@ const folderMap: Record<string, string[]> = {
 
 export async function GET(
   _request: Request,
-  { params }: { params: { folder: string; file: string } }
+  { params: paramsPromise }: { params: Promise<{ folder: string; file: string }> }
 ) {
+  const params = await paramsPromise;
   const candidates = Object.prototype.hasOwnProperty.call(folderMap, params.folder)
     ? folderMap[params.folder]
     : undefined;
@@ -21,15 +22,15 @@ export async function GET(
     return new Response("Not found", { status: 404 });
   }
   const resolvedFolder = candidates.find((candidate) =>
-    fs.existsSync(path.join(process.cwd(), candidate, params.file))
+    fs.existsSync(/*turbopackIgnore: true*/ path.join(/*turbopackIgnore: true*/ process.cwd(), candidate, params.file))
   );
 
   if (!resolvedFolder) {
     return new Response("Not found", { status: 404 });
   }
 
-  const fullPath = path.join(process.cwd(), resolvedFolder, params.file);
-  const file = fs.readFileSync(fullPath);
+  const fullPath = path.join(/*turbopackIgnore: true*/ process.cwd(), resolvedFolder, params.file);
+  const file = fs.readFileSync(/*turbopackIgnore: true*/ fullPath);
   const extension = path.extname(params.file).toLowerCase();
 
   const contentType =

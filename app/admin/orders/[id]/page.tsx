@@ -7,7 +7,8 @@ import { DatabaseNotConfiguredError } from "@/lib/db";
 import { getOrderById, publicOrderNumber } from "@/lib/orders";
 import { formatCurrency } from "@/lib/utils";
 
-export default async function AdminOrderDetailPage({ params }: { params: { id: string } }) {
+export default async function AdminOrderDetailPage({ params: paramsPromise }: { params: Promise<{ id: string }> }) {
+  const params = await paramsPromise;
   await requireAdminPage();
   let order;
   try {

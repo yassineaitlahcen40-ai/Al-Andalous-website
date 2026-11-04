@@ -20,7 +20,7 @@ export async function GET(request: Request) {
     if (error instanceof DatabaseNotConfiguredError) {
       return NextResponse.json({ error: "Admin orders require DATABASE_URL and the database migration." }, { status: 503 });
     }
-    console.error("Admin orders list failed", error);
+    console.error("Admin orders list failed");
     return NextResponse.json({ error: "Unable to load orders." }, { status: 500 });
   }
 }
