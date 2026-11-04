@@ -44,6 +44,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
             </a>
           </div>
           <LanguageSwitcher locale={locale} />
+          <nav aria-label="Languages" className="flex flex-wrap gap-4 text-sm text-white/80"><Link href="/ar" hrefLang="ar" lang="ar">العربية</Link><Link href="/fr" hrefLang="fr" lang="fr">Français</Link><Link href="/en" hrefLang="en" lang="en">English</Link></nav>
         </div>
       </div>
 

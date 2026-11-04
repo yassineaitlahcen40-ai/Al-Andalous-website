@@ -42,7 +42,7 @@ export function HeroSection({
           <div className="arch-frame luxury-card overflow-hidden p-3">
             <Image
               src={featured.imageUrl}
-              alt={featured.name}
+              alt={featured.imageAlt || featured.name}
               width={960}
               height={1280}
               sizes="(max-width: 1023px) 100vw, 50vw"

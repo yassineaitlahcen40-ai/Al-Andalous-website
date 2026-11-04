@@ -1,3 +1,6 @@
+import { headers } from "next/headers";
+import { isLocale, getDirection } from "@/lib/i18n";
+import { SITE_URL } from "@/lib/seo";
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Manrope, Noto_Naskh_Arabic } from "next/font/google";
 
@@ -22,19 +25,22 @@ const arabic = Noto_Naskh_Arabic({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
+  metadataBase: new URL(SITE_URL),
   title: "Al Andalous",
-  description: "Premium Moroccan kaftans with international elegance."
+  description: "Al Andalous kaftans for weddings, celebrations and evenings."
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const requestedLocale=(await headers()).get("x-site-locale") || "en";
+  const locale=isLocale(requestedLocale) ? requestedLocale : "en";
   return (
     <html
-      lang="en"
+      lang={locale}
+      dir={getDirection(locale)}
       className={`${display.variable} ${sans.variable} ${arabic.variable}`}
       suppressHydrationWarning
     >

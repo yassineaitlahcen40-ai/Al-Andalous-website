@@ -1,3 +1,4 @@
+import { Breadcrumbs } from "@/components/ui/breadcrumbs";
 import { dictionary, isLocale } from "@/lib/i18n";
 import { createPageMetadata } from "@/lib/metadata";
 import type { Locale } from "@/lib/types";
@@ -15,6 +16,7 @@ export default async function AboutPage({ params: paramsPromise }: { params: Pro
 
   return (
     <div className="section-shell py-16">
+      <Breadcrumbs locale={locale} path="/about" name={t.nav.about} />
       <div className="grid gap-8 lg:grid-cols-[0.9fr,1.1fr]">
         <div className="luxury-card p-8">
           <p className="text-xs font-semibold uppercase tracking-[0.35em] text-terracotta">

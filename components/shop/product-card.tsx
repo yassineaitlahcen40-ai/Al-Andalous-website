@@ -8,12 +8,15 @@ import { formatCurrency } from "@/lib/utils";
 
 export function ProductCard({
   locale,
-  product
+  product,
+  headingLevel = 3
 }: {
   locale: Locale;
   product: Product;
+  headingLevel?: 2 | 3;
 }) {
   const t = dictionary[locale];
+  const Heading = headingLevel === 2 ? "h2" : "h3";
 
   return (
     <article className="group product-card luxury-card overflow-hidden">
@@ -21,7 +24,7 @@ export function ProductCard({
         <div className="absolute inset-0 bg-gradient-to-t from-ink/15 via-transparent to-transparent opacity-0 transition group-hover:opacity-100" />
         <Image
           src={product.imageUrl}
-          alt={product.name}
+          alt={product.imageAlt || product.name}
           width={960}
           height={1280}
           sizes="(max-width: 767px) 100vw, (max-width: 1279px) 50vw, 33vw"
@@ -31,9 +34,9 @@ export function ProductCard({
       <div className="space-y-4 p-5">
         <div className="flex items-start justify-between gap-4">
           <div>
-            <h3 className="font-[var(--font-display)] text-3xl leading-none text-ink">
+            <Heading className="font-[var(--font-display)] text-3xl leading-none text-ink">
               <Link href={getLocalePath(locale, `/product/${product.id}`)}>{product.name}</Link>
-            </h3>
+            </Heading>
             <p className="mt-2 line-clamp-2 text-sm leading-6 text-[#645753]">
               {product.excerpt}
             </p>

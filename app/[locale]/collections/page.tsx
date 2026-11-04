@@ -1,3 +1,4 @@
+import { Breadcrumbs } from "@/components/ui/breadcrumbs";
 import { SectionHeading } from "@/components/sections/section-heading";
 import { ProductGrid } from "@/components/shop/product-grid";
 import { dictionary, isLocale } from "@/lib/i18n";
@@ -19,6 +20,7 @@ export default async function CollectionsPage({ params: paramsPromise }: { param
 
   return (
     <div className="section-shell space-y-16 py-16">
+      <Breadcrumbs locale={locale} path="/collections" name={t.nav.collections} />
       <div className="max-w-2xl">
         <p className="text-xs font-semibold uppercase tracking-[0.35em] text-terracotta">
           {t.sections.collections}

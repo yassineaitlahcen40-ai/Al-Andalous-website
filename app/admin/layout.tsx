@@ -1,3 +1,6 @@
+import type { Metadata } from "next";
+import { PRIVATE_ROBOTS } from "@/lib/metadata";
+export const metadata: Metadata = {title:"Administration | Al Andalous",robots:PRIVATE_ROBOTS};
 import Link from "next/link";
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {

@@ -218,3 +218,7 @@ Generated build output, TypeScript caches, dependency directories, local databas
 See [docs/LAUNCH.md](docs/LAUNCH.md) for the current capability audit, compromised-credential response, Vercel Pro + Neon setup, costs, exact empty environment placeholders and beginner dashboard steps. No cloud service is assumed to exist. Do not reuse any historical database credentials. Automatic Git deployments are disabled in vercel.json until a separate launch decision.
 
 The reviewed dependency upgrade uses Next.js 16.4.5 and React 19.3.1; run npm audit again before launch. Local tools include npm run admin:setup (hidden password input, no secrets printed), npm run db:migrate, npm run env:check -- --production, npm test and npm run test:smoke. No database is required to build or browse the catalogue.
+
+## Search and language metadata
+
+See [docs/SEO.md](docs/SEO.md) for the planned atwabalandalous.com canonicals, Arabic/French/English alternates, product and breadcrumb structured data, business facts to verify and the Google Search Console handoff. Public pages are prepared for crawling after an authorized launch; no deployment or indexing submission has been performed.

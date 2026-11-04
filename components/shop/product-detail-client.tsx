@@ -35,7 +35,7 @@ export function ProductDetailClient({
     <div className="section-shell py-12">
       <Link href={getLocalePath(locale, "/shop")} className="mb-6 inline-flex text-sm font-semibold text-emerald underline underline-offset-4">{t.common.continueShopping}</Link>
       <div className="grid gap-10 lg:grid-cols-[1.05fr,0.95fr]">
-        <ProductGallery images={product.images || [product.imageUrl]} name={product.name} locale={locale} />
+        <ProductGallery alt={product.imageAlt} images={product.images || [product.imageUrl]} name={product.name} locale={locale} />
 
         <div className="luxury-card flex flex-col justify-center p-8 md:p-10">
           <p className="text-xs font-semibold uppercase tracking-[0.35em] text-terracotta">

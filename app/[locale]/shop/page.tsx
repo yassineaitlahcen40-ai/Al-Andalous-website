@@ -1,3 +1,4 @@
+import { Breadcrumbs } from "@/components/ui/breadcrumbs";
 import { ShopBrowser } from "@/components/shop/shop-browser";
 import { dictionary, isLocale } from "@/lib/i18n";
 import { createPageMetadata } from "@/lib/metadata";
@@ -18,6 +19,7 @@ export default async function ShopPage({ params: paramsPromise }: { params: Prom
 
   return (
     <div className="section-shell py-16">
+      <Breadcrumbs locale={locale} path="/shop" name={t.nav.shop} />
       <div className="mb-10 max-w-2xl">
         <p className="text-xs font-semibold uppercase tracking-[0.35em] text-terracotta">
           {t.common.boutique}

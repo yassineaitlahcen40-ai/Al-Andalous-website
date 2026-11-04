@@ -1,10 +1,12 @@
+import { Breadcrumbs } from "@/components/ui/breadcrumbs";
+import { productStructuredData, serializeJsonLd } from "@/lib/structured-data";
 import { notFound } from "next/navigation";
 
 import { SectionHeading } from "@/components/sections/section-heading";
 import { ProductDetailClient } from "@/components/shop/product-detail-client";
 import { ProductGrid } from "@/components/shop/product-grid";
 import { dictionary, isLocale } from "@/lib/i18n";
-import { createPageMetadata } from "@/lib/metadata";
+import { createProductMetadata } from "@/lib/metadata";
 import { getProductById, getRelatedProducts } from "@/lib/products";
 import type { Locale } from "@/lib/types";
 
@@ -16,7 +18,8 @@ export async function generateMetadata({
   const params = await paramsPromise;
   const locale = isLocale(params.locale) ? params.locale : "en";
   const product = getProductById(params.id, locale as Locale);
-  return createPageMetadata(locale, product?.name || "Product", product?.excerpt);
+  if (!product) notFound();
+  return createProductMetadata(locale, product);
 }
 
 export default async function ProductPage({
@@ -34,6 +37,8 @@ export default async function ProductPage({
 
   return (
     <>
+      <div className="section-shell pt-6"><Breadcrumbs locale={locale} path={`/product/${product.id}`} name={product.name} product /></div>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{__html:serializeJsonLd(productStructuredData(locale,product))}} />
       <ProductDetailClient locale={locale} product={product} />
       <section className="section-shell py-8">
         <SectionHeading
