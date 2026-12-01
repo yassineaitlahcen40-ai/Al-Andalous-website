@@ -207,16 +207,16 @@
       "/media/kaftans-gallery/5-60.jpeg"
     ],
     "en": {
-      "name": "Royal Andalouse kaftan",
-      "description": "Royal Andalouse kaftan: burgundy with gold-coloured decorative panels. See the photographs for the front, sleeves and belt details."
+      "name": "Sultana kaftan",
+      "description": "Sultana kaftan: burgundy with gold-coloured decorative panels. See the photographs for the front, sleeves and belt details."
     },
     "fr": {
-      "name": "Caftan Royal Andalouse",
-      "description": "Caftan Royal Andalouse, bordeaux aux panneaux décoratifs dorés. Consultez les photos pour les détails du devant, des manches et de la ceinture."
+      "name": "Caftan Sultana",
+      "description": "Caftan Sultana, bordeaux aux panneaux décoratifs dorés. Consultez les photos pour les détails du devant, des manches et de la ceinture."
     },
     "ar": {
-      "name": "قفطان رويال الأندلس",
-      "description": "قفطان رويال الأندلس عنابي بأجزاء زخرفية ذهبية اللون. شاهدي الصور للتعرّف على تفاصيل الواجهة والأكمام والحزام."
+      "name": "قفطان سلطانة",
+      "description": "قفطان سلطانة عنابي بأجزاء زخرفية ذهبية اللون. شاهدي الصور للتعرّف على تفاصيل الواجهة والأكمام والحزام."
     }
   },
   "20": {
@@ -444,16 +444,16 @@
       "/media/kaftans-gallery/3-26.jpeg"
     ],
     "en": {
-      "name": "Jade kaftan",
-      "description": "Jade kaftan: green with a matching belt and simple lines. See the photographs for the front, sleeves and belt details."
+      "name": "Joud kaftan",
+      "description": "Joud kaftan: green with a matching belt and simple lines. See the photographs for the front, sleeves and belt details."
     },
     "fr": {
-      "name": "Caftan Jade",
-      "description": "Caftan Jade, vert avec une ceinture assortie et des lignes sobres. Consultez les photos pour les détails du devant, des manches et de la ceinture."
+      "name": "Caftan Joud",
+      "description": "Caftan Joud, vert avec une ceinture assortie et des lignes sobres. Consultez les photos pour les détails du devant, des manches et de la ceinture."
     },
     "ar": {
-      "name": "قفطان جيد",
-      "description": "قفطان جيد أخضر بحزام متناسق وخطوط بسيطة. شاهدي الصور للتعرّف على تفاصيل الواجهة والأكمام والحزام."
+      "name": "قفطان جود",
+      "description": "قفطان جود أخضر بحزام متناسق وخطوط بسيطة. شاهدي الصور للتعرّف على تفاصيل الواجهة والأكمام والحزام."
     }
   },
   "32": {
@@ -551,15 +551,15 @@
       "/media/kaftans-gallery/37-32.jpeg"
     ],
     "en": {
-      "name": "Naima kaftan — terracotta and gold",
+      "name": "Layan kaftan — terracotta and gold",
       "description": "A kaftan in terracotta and gold. Decorative trim frames the front and sleeves, complemented by a coordinating waist belt."
     },
     "fr": {
-      "name": "Caftan Naima — terracotta et doré",
+      "name": "Caftan Layan — terracotta et doré",
       "description": "Un caftan terracotta et doré. Des bordures décoratives soulignent le devant et les manches, avec une ceinture coordonnée."
     },
     "ar": {
-      "name": "قفطان نعيمة — طوبي وذهبي",
+      "name": "قفطان ليان — طوبي وذهبي",
       "description": "قفطان بلون طوبي وذهبي. زخارف على الحواف والأكمام مع حزام متناسق عند الخصر."
     },
     "collection": "elegant"
@@ -569,15 +569,15 @@
       "/media/kaftans-gallery/38-33.jpeg"
     ],
     "en": {
-      "name": "Souad kaftan — forest green",
+      "name": "Jana kaftan — forest green",
       "description": "A kaftan in forest green. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
     },
     "fr": {
-      "name": "Caftan Souad — vert forêt",
+      "name": "Caftan Jana — vert forêt",
       "description": "Un caftan vert forêt. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
     },
     "ar": {
-      "name": "قفطان سعاد — أخضر داكن",
+      "name": "قفطان جنى — أخضر داكن",
       "description": "قفطان بلون أخضر داكن. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
     },
     "collection": "featured"
@@ -623,15 +623,15 @@
       "/media/kaftans-gallery/41-38.jpeg"
     ],
     "en": {
-      "name": "Latifa kaftan — black and red",
+      "name": "Leen kaftan — black and red",
       "description": "A kaftan in black and red. An all-over patterned finish brings depth to this long silhouette, with contrasting borders and a waist belt."
     },
     "fr": {
-      "name": "Caftan Latifa — noir et rouge",
+      "name": "Caftan Leen — noir et rouge",
       "description": "Un caftan noir et rouge. Un motif sur l’ensemble du vêtement enrichit cette silhouette longue, avec des bordures contrastantes et une ceinture."
     },
     "ar": {
-      "name": "قفطان لطيفة — أسود وأحمر",
+      "name": "قفطان لين — أسود وأحمر",
       "description": "قفطان بلون أسود وأحمر. نقوش تغطي التصميم وتضيف عمقاً للإطلالة الطويلة مع حواف متباينة وحزام عند الخصر."
     },
     "collection": "special"
@@ -766,11 +766,11 @@
       "/media/kaftans-gallery/48-46.jpeg"
     ],
     "en": {
-      "name": "Zohra kaftan — burgundy and gold",
+      "name": "Zahraa kaftan — burgundy and gold",
       "description": "A kaftan in burgundy and gold. An all-over patterned finish brings depth to this long silhouette, with contrasting borders and a waist belt."
     },
     "fr": {
-      "name": "Caftan Zohra — bordeaux et doré",
+      "name": "Caftan Zahraa — bordeaux et doré",
       "description": "Un caftan bordeaux et doré. Un motif sur l’ensemble du vêtement enrichit cette silhouette longue, avec des bordures contrastantes et une ceinture."
     },
     "ar": {
@@ -820,11 +820,11 @@
       "/media/kaftans-gallery/51-49.jpeg"
     ],
     "en": {
-      "name": "Chahd kaftan — red and gold",
+      "name": "Shahd kaftan — red and gold",
       "description": "A kaftan in red and gold. Decorative trim frames the front and sleeves, complemented by a coordinating waist belt."
     },
     "fr": {
-      "name": "Caftan Chahd — rouge et doré",
+      "name": "Caftan Shahd — rouge et doré",
       "description": "Un caftan rouge et doré. Des bordures décoratives soulignent le devant et les manches, avec une ceinture coordonnée."
     },
     "ar": {
@@ -1099,7 +1099,7 @@
       "description": "Un caftan terracotta et doré. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
     },
     "ar": {
-      "name": "قفطان فايزة — طوبي وذهبي",
+      "name": "قفطان فائزة — طوبي وذهبي",
       "description": "قفطان بلون طوبي وذهبي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
     },
     "collection": "featured"
@@ -1127,15 +1127,15 @@
       "/media/kaftans-gallery/68-69.jpeg"
     ],
     "en": {
-      "name": "Majda kaftan — royal blue",
+      "name": "Alya kaftan — royal blue",
       "description": "A kaftan in royal blue. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
     },
     "fr": {
-      "name": "Caftan Majda — bleu royal",
+      "name": "Caftan Alya — bleu royal",
       "description": "Un caftan bleu royal. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
     },
     "ar": {
-      "name": "قفطان ماجدة — أزرق ملكي",
+      "name": "قفطان علياء — أزرق ملكي",
       "description": "قفطان بلون أزرق ملكي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
     },
     "collection": "featured"
@@ -1217,11 +1217,11 @@
       "/media/kaftans-gallery/73-75.jpeg"
     ],
     "en": {
-      "name": "Nourane kaftan — mauve",
+      "name": "Nouran kaftan — mauve",
       "description": "A kaftan in mauve. A light-catching patterned finish and a defined waist create a refined evening silhouette."
     },
     "fr": {
-      "name": "Caftan Nourane — mauve",
+      "name": "Caftan Nouran — mauve",
       "description": "Un caftan mauve. Un motif aux reflets lumineux et une taille soulignée composent une silhouette de soirée raffinée."
     },
     "ar": {
@@ -1235,15 +1235,15 @@
       "/media/kaftans-gallery/74-76.jpeg"
     ],
     "en": {
-      "name": "Intissar kaftan — burgundy and gold",
+      "name": "Lujain kaftan — burgundy and gold",
       "description": "A kaftan in burgundy and gold. Extensive decorative motifs frame the front and sleeves for a striking occasion look, finished with a coordinating belt."
     },
     "fr": {
-      "name": "Caftan Intissar — bordeaux et doré",
+      "name": "Caftan Lujain — bordeaux et doré",
       "description": "Un caftan bordeaux et doré. Des motifs décoratifs généreux soulignent le devant et les manches pour une tenue de cérémonie, avec une ceinture coordonnée."
     },
     "ar": {
-      "name": "قفطان انتصار — عنابي وذهبي",
+      "name": "قفطان لجين — عنابي وذهبي",
       "description": "قفطان بلون عنابي وذهبي. زخارف غنية تزين الواجهة والأكمام لإطلالة مناسبة للاحتفالات مع حزام متناسق."
     },
     "collection": "featured"
@@ -1379,15 +1379,15 @@
       "/media/kaftans-gallery/82-86.jpeg"
     ],
     "en": {
-      "name": "Karima kaftan — emerald green and gold",
+      "name": "Raneem kaftan — emerald green and gold",
       "description": "A kaftan in emerald green and gold. Decorative trim frames the front and sleeves, complemented by a coordinating waist belt."
     },
     "fr": {
-      "name": "Caftan Karima — vert émeraude et doré",
+      "name": "Caftan Raneem — vert émeraude et doré",
       "description": "Un caftan vert émeraude et doré. Des bordures décoratives soulignent le devant et les manches, avec une ceinture coordonnée."
     },
     "ar": {
-      "name": "قفطان كريمة — أخضر زمردي وذهبي",
+      "name": "قفطان رنيم — أخضر زمردي وذهبي",
       "description": "قفطان بلون أخضر زمردي وذهبي. زخارف على الحواف والأكمام مع حزام متناسق عند الخصر."
     },
     "collection": "elegant"
@@ -1405,8 +1405,8 @@
       "description": "Caftan Malika, rouge aux décors dorés. Consultez les photos pour les détails du devant, des manches et de la ceinture."
     },
     "ar": {
-      "name": "قفطان مالكة",
-      "description": "قفطان مالكة أحمر بزخارف ذهبية اللون. شاهدي الصور للتعرّف على تفاصيل الواجهة والأكمام والحزام."
+      "name": "قفطان ملكة",
+      "description": "قفطان ملكة أحمر بزخارف ذهبية اللون. شاهدي الصور للتعرّف على تفاصيل الواجهة والأكمام والحزام."
     }
   },
   "83": {
@@ -1414,15 +1414,15 @@
       "/media/kaftans-gallery/83-88.jpeg"
     ],
     "en": {
-      "name": "Fatiha kaftan — blush pink",
+      "name": "Aseel kaftan — blush pink",
       "description": "A kaftan in blush pink. A light-catching patterned finish and a defined waist create a refined evening silhouette."
     },
     "fr": {
-      "name": "Caftan Fatiha — rose poudré",
+      "name": "Caftan Aseel — rose poudré",
       "description": "Un caftan rose poudré. Un motif aux reflets lumineux et une taille soulignée composent une silhouette de soirée raffinée."
     },
     "ar": {
-      "name": "قفطان فتيحة — وردي فاتح",
+      "name": "قفطان أسيل — وردي فاتح",
       "description": "قفطان بلون وردي فاتح. نقوش تعكس الضوء مع خصر محدد تمنح القطعة إطلالة مسائية أنيقة."
     },
     "collection": "special"
@@ -1432,15 +1432,15 @@
       "/media/kaftans-gallery/84-90.jpeg"
     ],
     "en": {
-      "name": "Rachida kaftan — taupe",
+      "name": "Razan kaftan — taupe",
       "description": "A kaftan in taupe. Clean lines and a contrasting waist belt create a simple, balanced silhouette."
     },
     "fr": {
-      "name": "Caftan Rachida — taupe",
+      "name": "Caftan Razan — taupe",
       "description": "Un caftan taupe. Des lignes épurées et une ceinture contrastante dessinent une silhouette sobre et équilibrée."
     },
     "ar": {
-      "name": "قفطان رشيدة — رمادي بني",
+      "name": "قفطان رزان — رمادي بني",
       "description": "قفطان بلون رمادي بني. خطوط بسيطة وحزام بلون متباين يمنحان القطعة إطلالة متوازنة."
     },
     "collection": "elegant"
@@ -1529,12 +1529,12 @@
   "8": {
     "images": [],
     "en": {
-      "name": "Bahia kaftan",
-      "description": "Bahia kaftan: sky blue with a contrasting blue belt. See the photographs for the front, sleeves and belt details."
+      "name": "Bahiya kaftan",
+      "description": "Bahiya kaftan: sky blue with a contrasting blue belt. See the photographs for the front, sleeves and belt details."
     },
     "fr": {
-      "name": "Caftan Bahia",
-      "description": "Caftan Bahia, bleu ciel avec une ceinture bleue contrastante. Consultez les photos pour les détails du devant, des manches et de la ceinture."
+      "name": "Caftan Bahiya",
+      "description": "Caftan Bahiya, bleu ciel avec une ceinture bleue contrastante. Consultez les photos pour les détails du devant, des manches et de la ceinture."
     },
     "ar": {
       "name": "قفطان بهية",
