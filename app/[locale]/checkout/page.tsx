@@ -1,4 +1,3 @@
-import { isDatabaseConfigured } from "@/lib/db";
 import { CheckoutClient } from "@/components/shop/checkout-client";
 import { dictionary, isLocale } from "@/lib/i18n";
 import { createPageMetadata } from "@/lib/metadata";
@@ -21,7 +20,7 @@ export default async function CheckoutPage({ params: paramsPromise }: { params: 
           {dictionary[locale].sections.checkoutTitle}
         </h1>
       </div>
-      <CheckoutClient locale={locale} available={isDatabaseConfigured} />
+      <CheckoutClient locale={locale} />
     </>
   );
 }

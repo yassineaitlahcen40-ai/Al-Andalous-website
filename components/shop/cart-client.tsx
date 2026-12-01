@@ -89,8 +89,8 @@ export function CartClient({ locale }: { locale: Locale }) {
               <span>{formatCurrency(subtotal, locale)}</span>
             </div>
             <div className="flex justify-between">
-              <span>{t.common.shipping}</span>
-              <span>{t.common.calculatedLater}</span>
+              <span>{t.checkout.deliveryFee}</span>
+              <span>{formatCurrency(0, locale)}</span>
             </div>
             <div className="flex justify-between border-t border-[#eadcc5] pt-4 text-base font-semibold text-ink">
               <span>{t.common.total}</span>

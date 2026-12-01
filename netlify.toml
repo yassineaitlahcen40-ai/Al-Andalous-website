@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build -- --webpack"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+[functions]
+  included_files = ["kaftans-pics/**", "kaftans-gallery/**", "descriptions/**", "description/**", "sizes-prices/**", "design/**"]
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"

@@ -132,7 +132,7 @@ export async function POST(request: Request) {
       orderNumber: publicOrderNumber(order),
       paymentMethod: "cod",
       total: order.total,
-      message: "Your order has been received. We will contact you to confirm delivery details."
+      message: "We’ve received your order request. Al Andalous will contact you to confirm your order and delivery details."
     });
   } catch (error) {
     console.error("Order creation failed");

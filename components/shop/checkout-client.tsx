@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { FormEvent, useRef, useState } from "react";
 
+import { isSavedOrderResponse } from "@/lib/checkout-result";
 import { dictionary } from "@/lib/i18n";
 import { getLocalePath } from "@/lib/site";
 import type { Locale } from "@/lib/types";
@@ -34,7 +35,7 @@ const emptyCustomer: Customer = {
   postalCode: ""
 };
 
-export function CheckoutClient({ locale, available = false }: { locale: Locale; available?: boolean }) {
+export function CheckoutClient({ locale }: { locale: Locale }) {
   const t = dictionary[locale];
   const { items, subtotal, clearCart } = useCart();
   const [customer, setCustomer] = useState(emptyCustomer);
@@ -55,7 +56,6 @@ export function CheckoutClient({ locale, available = false }: { locale: Locale; 
     event.preventDefault();
     setError("");
 
-    if (!available) return;
     if (!items.length) {
       setError(t.common.emptyCart);
       return;
@@ -77,8 +77,8 @@ export function CheckoutClient({ locale, available = false }: { locale: Locale; 
       });
       const result = (await response.json()) as { error?: string; orderNumber?: string; total?: number };
 
-      if (!response.ok) {
-        setError(result.error || t.checkout.paymentUnavailable);
+      if (!isSavedOrderResponse(response, result)) {
+        setError(t.checkout.paymentUnavailable);
         return;
       }
 
@@ -117,7 +117,6 @@ export function CheckoutClient({ locale, available = false }: { locale: Locale; 
 
   if (!items.length) return <div className="section-shell py-16"><div className="luxury-card p-12 text-center"><h1 className="font-[var(--font-display)] text-4xl">{t.common.emptyCart}</h1><Link href={getLocalePath(locale, "/shop")} className="btn-primary mt-6">{t.common.startShopping}</Link></div></div>;
 
-  if (!available) return <div className="section-shell py-16"><div className="luxury-card mx-auto max-w-2xl p-8 text-center"><h1 className="font-[var(--font-display)] text-4xl">{locale === "ar" ? "الطلبات غير متاحة بعد" : locale === "fr" ? "Les commandes ne sont pas encore disponibles" : "Ordering is not available yet"}</h1><p className="mt-4">{locale === "ar" ? "تواصلي مع المشغل للمساعدة. سلتك محفوظة." : locale === "fr" ? "Contactez notre atelier. Votre panier reste enregistré." : "Contact the atelier for help. Your bag is saved."}</p><Link href={getLocalePath(locale, "/contact")} className="btn-primary mt-6">{t.nav.contact}</Link></div></div>;
 
   return (
     <div className="section-shell py-16">
@@ -127,7 +126,7 @@ export function CheckoutClient({ locale, available = false }: { locale: Locale; 
             <p className="text-sm font-semibold uppercase tracking-[0.24em] text-[#7b6654]">{t.common.customerInfo}</p>
             <div className="mt-5 grid gap-4 md:grid-cols-2">
               <input required aria-label={t.contact.form.name} autoComplete="name" name="name" value={customer.name} onChange={(event) => updateCustomer("name", event.target.value)} className="input-base" placeholder={t.contact.form.name} />
-              <input type="email" aria-label={t.contact.form.email} autoComplete="email" name="email" value={customer.email} onChange={(event) => updateCustomer("email", event.target.value)} className="input-base" placeholder={t.contact.form.email} />
+              <input required type="email" aria-label={t.contact.form.email} autoComplete="email" name="email" value={customer.email} onChange={(event) => updateCustomer("email", event.target.value)} className="input-base" placeholder={t.contact.form.email} />
               <input required type="tel" aria-label={t.common.phone} autoComplete="tel" name="phone" value={customer.phone} onChange={(event) => updateCustomer("phone", event.target.value)} className="input-base" placeholder={t.common.phone} />
               <input required aria-label={t.contact.form.country} autoComplete="country-name" name="country" value={customer.country} onChange={(event) => updateCustomer("country", event.target.value)} className="input-base" placeholder={t.contact.form.country} />
             </div>
@@ -182,7 +181,7 @@ export function CheckoutClient({ locale, available = false }: { locale: Locale; 
           </div>
           <div className="mt-5 space-y-3 border-t border-[#eadcc5] pt-4 text-sm">
             <div className="flex justify-between text-[#5e514c]"><span>{t.common.subtotal}</span><span>{formatCurrency(subtotal, locale)}</span></div>
-            <div className="flex justify-between text-[#5e514c]"><span>{t.checkout.deliveryFee}</span><span>{t.checkout.free}</span></div>
+            <div className="flex justify-between text-[#5e514c]"><span>{t.checkout.deliveryFee}</span><span>{formatCurrency(0, locale)}</span></div>
             <div className="flex justify-between border-t border-[#eadcc5] pt-4 text-base font-semibold text-ink"><span>{t.common.total}</span><span>{formatCurrency(total, locale)}</span></div>
           </div>
           <p className="mt-5 text-xs leading-5 text-[#6d5c52]">{t.checkout.secureCheckout}</p>
