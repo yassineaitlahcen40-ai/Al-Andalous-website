@@ -57,8 +57,8 @@ export const dictionary = {
     },
     "hero": {
       "eyebrow": "Al Andalous · kaftans",
-      "title": "Al Andalous kaftans for your special occasions",
-      "text": "Explore the Atwab Al Andalous kaftan collection for weddings, celebrations and evenings in Morocco. Compare colours, decorative details, sizes and prices in MAD.",
+      "title": "Kaftans in Casablanca, delivered throughout Morocco",
+      "text": "Discover the Atwab Al Andalous kaftan collection from our shop in Casablanca. Compare colours, sizes and prices in MAD, then submit a cash-on-delivery order request. Delivery is included throughout Morocco; our team confirms your details on WhatsApp.",
       "ctaPrimary": "Browse the kaftans",
       "ctaSecondary": "About Al Andalous"
     },
@@ -126,7 +126,7 @@ export const dictionary = {
       "globalReady": "See prices in Moroccan dirhams and contact Al Andalous to confirm measurements and availability."
     },
     "shop": {
-      "description": "Explore every kaftan, sort by price, and select the silhouette that fits your celebration."
+      "description": "Browse kaftans from our Casablanca shop. Compare designs, sizes and prices in MAD, with delivery included throughout Morocco."
     },
     "collections": {
       "featured": "Showcasing standout designs chosen for their timeless lines and rich finishes.",
@@ -138,7 +138,7 @@ export const dictionary = {
       "body": "Explore the photographs, colours and decorative details of each design. Product pages show the listed size options and prices in Moroccan dirhams. Contact our team to confirm measurements, availability and any details you need before ordering."
     },
     "contact": {
-      "intro": "Contact Al Andalous about a kaftan, measurements or the details of your order. Please confirm availability and delivery arrangements with our team.",
+      "intro": "Contact our Casablanca shop about kaftans, measurements or your order. We deliver throughout Morocco, with delivery included. Our team contacts you on WhatsApp to confirm order and delivery details.",
       "form": {
         "name": "Full name",
         "email": "Email address",
@@ -183,8 +183,8 @@ export const dictionary = {
     },
     "hero": {
       "eyebrow": "Al Andalous · caftans",
-      "title": "Les caftans Al Andalous pour vos occasions",
-      "text": "Découvrez la collection de caftans Atwab Al Andalous pour les mariages, fêtes et soirées au Maroc. Comparez les couleurs, les détails décoratifs, les tailles et les prix en dirhams.",
+      "title": "Caftans à Casablanca, livraison partout au Maroc",
+      "text": "Découvrez la collection de caftans Atwab Al Andalous, notre boutique à Casablanca. Comparez les couleurs, les tailles et les prix en dirhams, puis envoyez votre demande de commande avec paiement à la livraison. La livraison est incluse partout au Maroc ; notre équipe confirme vos coordonnées sur WhatsApp.",
       "ctaPrimary": "Découvrir les caftans",
       "ctaSecondary": "À propos d’Al Andalous"
     },
@@ -252,7 +252,7 @@ export const dictionary = {
       "globalReady": "Consultez les prix en dirhams et contactez Al Andalous pour confirmer les mesures et la disponibilité."
     },
     "shop": {
-      "description": "Explorez chaque kaftan, triez par prix et trouvez la silhouette ideale pour votre celebration."
+      "description": "Découvrez les caftans de notre boutique à Casablanca. Comparez les modèles, les tailles et les prix en dirhams, avec livraison incluse partout au Maroc."
     },
     "collections": {
       "featured": "Des modeles remarquables choisis pour leurs lignes intemporelles et leurs finitions riches.",
@@ -264,7 +264,7 @@ export const dictionary = {
       "body": "Découvrez les photos, les couleurs et les détails décoratifs de chaque modèle. Les fiches indiquent les tailles proposées et les prix en dirhams marocains. Contactez notre équipe pour confirmer les mesures, la disponibilité et les précisions utiles avant de commander."
     },
     "contact": {
-      "intro": "Contactez Al Andalous pour toute question sur un caftan, les mesures ou votre commande. Confirmez la disponibilité et les modalités de livraison avec notre équipe.",
+      "intro": "Contactez notre boutique à Casablanca pour les caftans, les mesures ou votre commande. Nous livrons partout au Maroc, sans frais de livraison. Notre équipe vous contacte sur WhatsApp pour confirmer les détails de votre commande et de la livraison.",
       "form": {
         "name": "Nom complet",
         "email": "Adresse e-mail",
@@ -309,8 +309,8 @@ export const dictionary = {
     },
     "hero": {
       "eyebrow": "الأندلس · قفاطين للمناسبات",
-      "title": "قفاطين الأندلس لمناسباتك الخاصة",
-      "text": "اكتشفي تشكيلة قفاطين أثواب الأندلس للأعراس والاحتفالات والسهرات في المغرب. قارني الألوان والتفاصيل الزخرفية والمقاسات والأسعار بالدرهم.",
+      "title": "قفاطين في الدار البيضاء، والتوصيل إلى جميع أنحاء المغرب",
+      "text": "اكتشفي تشكيلة قفاطين أثواب الأندلس من متجرنا في الدار البيضاء. قارني الألوان والمقاسات والأسعار بالدرهم، ثم أرسلي طلب الشراء مع الدفع عند الاستلام. التوصيل مشمول إلى جميع أنحاء المغرب، ويتواصل معك فريقنا عبر واتساب لتأكيد التفاصيل.",
       "ctaPrimary": "تصفّحي القفاطين",
       "ctaSecondary": "تعرّفي على الأندلس"
     },
@@ -378,7 +378,7 @@ export const dictionary = {
       "globalReady": "اطّلعي على الأسعار بالدرهم المغربي، وتواصلي مع الأندلس لتأكيد القياسات والتوفر."
     },
     "shop": {
-      "description": "تصفحي جميع القفاطين، رتبي حسب السعر، واختاري التصميم المناسب لمناسبتك."
+      "description": "تصفّحي قفاطين متجرنا في الدار البيضاء. قارني التصاميم والمقاسات والأسعار بالدرهم، مع توصيل مشمول إلى جميع أنحاء المغرب."
     },
     "collections": {
       "featured": "تصاميم مختارة بعناية لخطوطها الخالدة وتشطيباتها الغنية.",
@@ -390,7 +390,7 @@ export const dictionary = {
       "body": "تعرّفي على كل تصميم من خلال صوره وألوانه وتفاصيله الزخرفية. تعرض صفحات المنتجات خيارات المقاسات والأسعار بالدرهم المغربي. تواصلي مع فريقنا لتأكيد القياسات والتوفر وأي تفاصيل تحتاجينها قبل الطلب."
     },
     "contact": {
-      "intro": "تواصلي مع الأندلس للاستفسار عن قفطان أو القياسات أو تفاصيل طلبك. يرجى تأكيد التوفر وترتيبات التوصيل مع فريقنا.",
+      "intro": "تواصلي مع متجرنا في الدار البيضاء للاستفسار عن القفاطين أو القياسات أو طلبك. نوصل إلى جميع أنحاء المغرب دون رسوم توصيل. يتواصل معك فريقنا عبر واتساب لتأكيد تفاصيل الطلب والتوصيل.",
       "form": {
         "name": "الاسم الكامل",
         "email": "البريد الالكتروني",
