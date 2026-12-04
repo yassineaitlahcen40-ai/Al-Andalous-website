@@ -57,7 +57,7 @@ export const dictionary = {
     },
     "hero": {
       "eyebrow": "Al Andalous · kaftans",
-      "title": "Kaftans in Casablanca, delivered throughout Morocco",
+      "title": "Kaftans in Casablanca, with delivery throughout Morocco",
       "text": "Discover the Atwab Al Andalous kaftan collection from our shop in Casablanca. Compare colours, sizes and prices in MAD, then submit a cash-on-delivery order request. Delivery is included throughout Morocco; our team confirms your details on WhatsApp.",
       "ctaPrimary": "Browse the kaftans",
       "ctaSecondary": "About Al Andalous"
