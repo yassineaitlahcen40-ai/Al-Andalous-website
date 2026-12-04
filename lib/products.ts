@@ -1,5 +1,8 @@
 import { cache } from "react";
 import additionsJson from "./catalog-additions.json";
+import modelImagesJson from "./model-images.json";
+
+const modelImages = modelImagesJson as Record<string, string[]>;
 import fs from "fs";
 import path from "path";
 
@@ -118,15 +121,19 @@ export const getProducts = cache(function getProducts(locale: Locale = "en"): Pr
     const { name, description } = getLocalizedDescription(id, locale);
     const sizes = parseSizesFile(id);
     const excerpt = description.split("\n")[0];
+    const originalImage = `/media/kaftans-pics/${image}`;
+    const models = modelImages[id] || [];
+    const originalGallery = Number(id) >= 9 ? additions[id]?.images.slice(1) || [] : additions[id]?.images || [];
+    const images = [...new Set([...(models.length ? [models[0]] : []), originalImage, ...originalGallery, ...models.slice(1)])];
 
     return {
       id,
       name,
       description,
       excerpt,
-      imageUrl: `/media/kaftans-pics/${image}`,
-      imageAlt: Number(id) <= 8 ? description.split(".")[0] : name,
-      images: [`/media/kaftans-pics/${image}`, ...(Number(id) >= 9 ? additions[id]?.images.slice(1) || [] : additions[id]?.images || [])],
+      imageUrl: images[0],
+      imageAlt: models.length ? name : Number(id) <= 8 ? description.split(".")[0] : name,
+      images,
       sizes,
       defaultPrice: sizes[0]?.price ?? 0,
       collection: additions[id]?.collection || getCollection(Number(id))
