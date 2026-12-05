@@ -15,7 +15,7 @@ function metadata(locale:Locale,path:string,title:string,description:string,imag
 }
 export function createPageMetadata(locale:Locale,page:PageKey):Metadata {
  const [title,description]=pageCopy[locale][page];
- return metadata(locale,pagePaths[page],title,description,"/media/design/logo.png",!["Cart","Checkout"].includes(page));
+ return metadata(locale,pagePaths[page],title,description,"/media/design/logo-hq.webp",!["Cart","Checkout"].includes(page));
 }
 export function createProductMetadata(locale:Locale,product:Product):Metadata {
  const description=product.description.startsWith(product.name) ? product.description : `${product.name}. ${product.description}`;

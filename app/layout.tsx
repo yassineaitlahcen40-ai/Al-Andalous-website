@@ -26,7 +26,7 @@ const arabic = Noto_Naskh_Arabic({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  icons: { icon: { url: "/media/design/logo.png", type: "image/png" }, apple: "/media/design/logo.png" },
+  icons: { icon: { url: "/media/design/favicon-v2.png", type: "image/png" }, apple: "/media/design/apple-touch-icon-v2.png" },
   title: "Al Andalous",
   description: "Al Andalous kaftans for weddings, celebrations and evenings."
 };
